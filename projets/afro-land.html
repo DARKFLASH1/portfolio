@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AFRO_LAND, application mobile · Votre Nom</title>
+  <meta name="description" content="AFRO_LAND : application mobile pour découvrir l'Afrique. Carte interactive, fiches des 54 pays, recherche et quiz. Ionic, Angular 20, Capacitor et Leaflet.">
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../projet.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- EN-TÊTE (identique sur les 5 pages projet) -->
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="top-left">
+        <a class="brand" href="../index.html">
+          <span class="monogram" aria-hidden="true">VN</span>
+          <span>Votre Nom</span>
+        </a>
+        <span class="top-sep" aria-hidden="true"></span>
+        <a class="top-back" href="../index.html#projets">← Retour aux projets</a>
+      </div>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="../index.html#projets" aria-current="page">Projets</a>
+        <a href="../index.html#apropos">À propos</a>
+        <a href="../index.html#competences">Compétences</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary btn-small" href="../index.html#contact">Discutons</a>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- 1. EN-TÊTE DU PROJET -->
+    <section class="case-head">
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="crumbs">
+          <a class="back" href="../index.html#projets">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Retour aux projets
+          </a>
+          <div class="badges">
+            <span class="badge badge-live"><span class="ping" aria-hidden="true"></span> Code public</span>
+            <span class="badge">Application mobile</span>
+          </div>
+        </div>
+
+        <p class="case-kicker"><span class="num">04 / Application mobile</span><span class="when">2026</span></p>
+        <h1 class="case-title">AFRO_LAND, <span class="accent">découvrir l'Afrique</span></h1>
+        <p class="case-lead">
+          Une application pour découvrir le continent : une carte interactive où chaque pays est
+          coloré selon sa région, une fiche pour chacun des 54 pays, une recherche qui tolère les
+          accents oubliés, et un quiz de 10 questions tirées au hasard.
+        </p>
+
+        <!-- TODO : vérifie « Rôle » et « Cadre » (projet personnel ? de formation ?) -->
+        <dl class="meta-strip">
+          <div><dt class="label">Rôle</dt><dd><strong>Développeur mobile</strong><br><small class="c-primary">Interface et données</small></dd></div>
+          <div><dt class="label">Cadre</dt><dd><strong>Projet personnel</strong><br><small>Seul développeur</small></dd></div>
+          <div><dt class="label">Année</dt><dd><strong>2026</strong><br><small class="c-cyan">Code public sur GitHub</small></dd></div>
+          <div><dt class="label">Plateforme</dt><dd><strong>Android</strong><br><small>Via Capacitor</small></dd></div>
+          <div><dt class="label">Stack</dt><dd><strong>Ionic · Angular 20</strong><br><small class="c-violet">Capacitor · Leaflet</small></dd></div>
+        </dl>
+
+        <!-- 2. VISUEL PRINCIPAL
+             TODO : remplace ce bloc par une capture de la carte
+             (voir l'en-tête de projets/bibesta.html pour l'exemple) -->
+        <figure class="case-visual">
+          <div class="visual-frame media-art art-afro" role="img" aria-label="Illustration : carte avec des points pour les pays et la position de l'utilisateur">
+            <span class="media-label">Carte · Quiz · 54 pays</span>
+            <div class="art-map" aria-hidden="true">
+              <span style="--x:30%;--y:18%"></span><span style="--x:52%;--y:26%"></span><span style="--x:22%;--y:52%"></span>
+              <span style="--x:45%;--y:62%"></span><span style="--x:66%;--y:44%"></span><span style="--x:58%;--y:82%"></span>
+              <span style="--x:74%;--y:22%"></span><span style="--x:84%;--y:60%"></span><span style="--x:12%;--y:30%"></span>
+              <span class="me" style="--x:38%;--y:40%"></span>
+            </div>
+            <span class="media-meta"><span class="dot" aria-hidden="true"></span> Géolocalisation sur Android</span>
+          </div>
+          <figcaption class="visual-caption">
+            <span>Illustration de la carte : chaque point est un pays, le point bleu votre position.</span>
+            <span>Leaflet · GeoJSON</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. CHIFFRES CLÉS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="row-head">
+          <p class="kicker"><span class="bar" aria-hidden="true"></span> En chiffres</p>
+          <span class="label">Contenu de l'application</span>
+        </div>
+        <div class="figures">
+          <div class="figure">
+            <span class="label">Pays</span>
+            <span class="big c-primary">54</span>
+            <strong>fiches pays</strong>
+            <p>Une fiche pour chaque pays du continent, avec ses images.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Régions</span>
+            <span class="big c-cyan">5</span>
+            <strong>régions colorées</strong>
+            <p>Nord, Ouest, Centre, Est et Sud, chacune avec sa page et sa couleur.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Quiz</span>
+            <span class="big">10</span>
+            <strong>questions par partie</strong>
+            <p>Tirées au hasard à chaque nouvelle partie.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Carte</span>
+            <span class="big c-violet">1</span>
+            <strong>carte interactive</strong>
+            <p>Leaflet et un fichier GeoJSON des frontières africaines.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LE BESOIN ET LES OBJECTIFS -->
+    <section class="case-section">
+      <div class="wrap split">
+        <div class="split-text">
+          <p class="kicker kicker-violet"><span class="bar" aria-hidden="true"></span> L'idée</p>
+          <h2>Apprendre la géographie de l'Afrique en jouant avec une carte.</h2>
+          <p>
+            AFRO_LAND rassemble les 54 pays du continent dans une seule application. On les
+            découvre sur la carte, par région ou par la recherche, puis on vérifie ce qu'on a
+            retenu avec le quiz.
+          </p>
+          <p>
+            L'application est construite avec Ionic et Angular, puis empaquetée pour Android avec
+            Capacitor, qui donne accès à la position du téléphone.
+          </p>
+          <div class="callout">
+            <b>Une recherche qui pardonne</b>
+            <p>« Benin » trouve le Bénin, « Cote d'Ivoire » trouve la Côte d'Ivoire : les accents oubliés ne bloquent pas la recherche.</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="panel">
+            <div class="panel-head">
+              <span class="label">Objectifs</span>
+              <span class="label">Expérience</span>
+            </div>
+            <div class="goals">
+              <div class="goal"><b>Explorer</b><p>Une carte où l'on touche un pays pour l'ouvrir, colorée par région.</p></div>
+              <div class="goal"><b>Se repérer</b><p>La géolocalisation place l'utilisateur sur la carte.</p></div>
+              <div class="goal"><b>Retrouver</b><p>Une recherche tolérante et une page de favoris.</p></div>
+              <div class="goal"><b>Retenir</b><p>Un quiz court, différent à chaque partie.</p></div>
+            </div>
+          </div>
+
+          <div class="terminal" role="img" aria-label="Les pages de l'application">
+            <div class="terminal-bar">
+              <span class="lights"><i></i><i></i><i></i> &nbsp;src/app</span>
+              <span class="ok">Ionic + Angular</span>
+            </div>
+            <p><span class="p">accueil/</span> &nbsp;&nbsp;&nbsp;entrée de l'application</p>
+            <p><span class="p">carte/</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;carte Leaflet</p>
+            <p><span class="p">afr-*/</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;une page par région</p>
+            <p><span class="p">pays/</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fiche d'un pays</p>
+            <p><span class="p">quiz/</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10 questions au hasard</p>
+            <p class="ok-line">&gt; favoris/ et profil/ complètent l'application.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ARCHITECTURE -->
+    <section class="case-section section-tint">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Architecture</p>
+          <h2>Une application web empaquetée pour Android</h2>
+          <p>Le même code Angular tourne dans le navigateur et sur le téléphone ; Capacitor fait le lien avec Android.</p>
+        </div>
+
+        <div class="layers">
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 01</span><span class="badge">Interface</span></div>
+            <h3>Ionic + Angular 20</h3>
+            <p>Des composants mobiles prêts à l'emploi.</p>
+            <pre class="code"><span class="cm">// Une page par écran</span>
+<span class="k">accueil</span>   <span class="k">afrique</span>
+<span class="k">carte</span>     <span class="k">pays</span>
+<span class="k">quiz</span>      <span class="k">favoris</span>
+<span class="k">profil</span></pre>
+            <ul class="dots">
+              <li>Une page Angular par écran</li>
+              <li>Recherche insensible aux accents</li>
+              <li>Quiz tiré au hasard</li>
+            </ul>
+          </div>
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 02</span><span class="badge">Carte</span></div>
+            <h3>Leaflet</h3>
+            <p>La carte interactive, dessinée à partir des frontières.</p>
+            <pre class="code"><span class="cm">// assets/</span>
+<span class="k">africa.geojson</span>  frontières
+<span class="k">couleur</span>         selon la région
+<span class="k">toucher</span>         ouvre la fiche</pre>
+            <ul class="dots">
+              <li>Données géographiques en GeoJSON</li>
+              <li>Pays colorés par région</li>
+              <li>Position de l'utilisateur affichée</li>
+            </ul>
+          </div>
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 03</span><span class="badge">Téléphone</span></div>
+            <h3>Capacitor</h3>
+            <p>Le pont entre le code web et Android.</p>
+            <pre class="code"><span class="cm">// services/</span>
+<span class="k">location.service</span>
+  position GPS du téléphone</pre>
+            <ul class="dots">
+              <li>Application Android installable</li>
+              <li>Accès à la géolocalisation</li>
+              <li>Images embarquées dans l'application</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pipeline">
+          <div class="panel-head">
+            <span class="label">Parcours de l'utilisateur</span>
+            <span class="label">De la carte au quiz</span>
+          </div>
+          <div class="steps">
+            <div class="step"><span class="label">01 Accueil</span><strong>Le continent</strong><p>Point de départ vers la carte et les régions.</p></div>
+            <div class="step"><span class="label">02 Carte</span><strong>Explorer</strong><p>Toucher un pays, voir sa région, se situer.</p></div>
+            <div class="step"><span class="label">03 Fiche</span><strong>Découvrir</strong><p>La fiche du pays, à garder en favori.</p></div>
+            <div class="step"><span class="label">04 Quiz</span><strong>Vérifier</strong><p>10 questions pour tester ce qu'on a retenu.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FONCTIONNALITÉS CLÉS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker"><span class="bar" aria-hidden="true"></span> Fonctionnalités</p>
+          <h2>Ce que fait l'application</h2>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Carte interactive</h3>
+            <p class="label">Leaflet</p>
+            <p>Chaque pays est coloré selon sa région, avec une légende. On touche un pays pour ouvrir sa fiche, et un marqueur « Vous êtes ici » montre où l'on se trouve.</p>
+            <div class="mini">
+              Cinq régions
+              <div class="mini-flow"><span>Nord</span><span>Ouest</span><span>Centre</span><span>Est</span><span>Sud</span></div>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Recherche tolérante</h3>
+            <p class="label">Fiches pays</p>
+            <p>La recherche ignore les accents : on trouve un pays même en tapant vite. Les pays préférés se gardent en favoris.</p>
+            <div class="mini">
+              <div class="mini-row"><span>« senegal »</span><b>Sénégal ✓</b></div>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Quiz</h3>
+            <p class="label">10 questions</p>
+            <p>Des questions tirées au hasard à chaque partie, pour vérifier ce qu'on a retenu des pays et des régions.</p>
+            <div class="mini">
+              Chaque partie
+              <div class="mini-flow"><span>mélanger</span><i>→</i><span>en garder 10</span><i>→</i><span>score</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LIENS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="row-head">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Pour aller plus loin</p>
+        </div>
+        <div class="links">
+          <div class="link-card">
+            <span class="label">Code source</span>
+            <h3>Le dépôt GitHub</h3>
+            <p>Les pages Ionic, la carte, le quiz et les données des pays.</p>
+            <a class="more" href="https://github.com/DARKFLASH1/AFRO_LAND" target="_blank" rel="noopener">Voir le code <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="link-card">
+            <span class="label">Données</span>
+            <h3>La carte</h3>
+            <p>Les frontières viennent d'un fichier GeoJSON affiché avec Leaflet.</p>
+            <a class="more" href="https://github.com/DARKFLASH1/AFRO_LAND/tree/HEAD/src/app/carte" target="_blank" rel="noopener">Voir le code de la carte <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="link-card">
+            <span class="label">Une question ?</span>
+            <h3>Parlons-en</h3>
+            <p>Ionic, Capacitor, cartes interactives : je vous montre comment c'est construit.</p>
+            <a class="more" href="../index.html#contact">Me contacter <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PROJET PRÉCÉDENT / SUIVANT + CONTACT -->
+    <section class="case-section">
+      <div class="wrap">
+        <nav class="pn" aria-label="Autres projets">
+          <a href="vtech-digest.html">
+            <span class="label">← Projet précédent</span>
+            <strong>VTECH Digest, application Android</strong>
+            <span>Ma veille quotidienne, résumée et lisible hors ligne</span>
+          </a>
+          <a href="file-attente.html">
+            <span class="label">Projet suivant →</span>
+            <strong>Gestion de file d'attente</strong>
+            <span>Tickets, guichets et écran en direct, en équipe de sept</span>
+          </a>
+        </nav>
+
+        <div class="cta">
+          <h2>Un stage à proposer ?</h2>
+          <p>Je cherche un stage en développement web, et je prends aussi des missions en freelance. Écrivez-moi, je réponds vite.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="../index.html#contact">Me contacter <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="../index.html#projets">Voir les autres projets</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">Votre Nom</p>
+        <p class="footer-sub">Développeur Java &amp; Angular, à la recherche d'un stage.</p>
+      </div>
+      <p class="footer-copy">© <span id="annee"></span> Votre Nom</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

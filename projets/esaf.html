@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESAF, site d'un magasin · Votre Nom</title>
+  <meta name="description" content="ESAF : site de magasin avec catalogue, fiches produit, promotions et back-office. Java 21, Spring Boot 4, Angular avec rendu serveur, PostgreSQL. Projet client.">
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../projet.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- EN-TÊTE (identique sur les 5 pages projet) -->
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="top-left">
+        <a class="brand" href="../index.html">
+          <span class="monogram" aria-hidden="true">VN</span>
+          <span>Votre Nom</span>
+        </a>
+        <span class="top-sep" aria-hidden="true"></span>
+        <a class="top-back" href="../index.html#projets">← Retour aux projets</a>
+      </div>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="../index.html#projets" aria-current="page">Projets</a>
+        <a href="../index.html#apropos">À propos</a>
+        <a href="../index.html#competences">Compétences</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary btn-small" href="../index.html#contact">Discutons</a>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- 1. EN-TÊTE DU PROJET -->
+    <section class="case-head">
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="crumbs">
+          <a class="back" href="../index.html#projets">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Retour aux projets
+          </a>
+          <div class="badges">
+            <span class="badge badge-live"><span class="ping" aria-hidden="true"></span> En cours</span>
+            <span class="badge">Projet client</span>
+          </div>
+        </div>
+
+        <p class="case-kicker"><span class="num">02 / Site web pour un client</span><span class="when">2026 · en cours</span></p>
+        <h1 class="case-title">ESAF, <span class="accent">site d'un magasin</span></h1>
+        <p class="case-lead">
+          Le site d'un magasin : catalogue, fiches produit et promotions. Le client contacte
+          le magasin par formulaire ou par WhatsApp, et l'équipe gère tout depuis un back-office.
+          Seul développeur, à partir d'un cahier des charges validé avec la direction.
+        </p>
+
+        <dl class="meta-strip">
+          <div><dt class="label">Rôle</dt><dd><strong>Seul développeur</strong><br><small class="c-primary">Conception, code, mise en ligne</small></dd></div>
+          <div><dt class="label">Client</dt><dd><strong>Un magasin</strong><br><small>Cahier des charges validé</small></dd></div>
+          <div><dt class="label">Année</dt><dd><strong>2026</strong><br><small class="c-cyan">En cours, par phases</small></dd></div>
+          <div><dt class="label">Plateforme</dt><dd><strong>Web</strong><br><small>Site public + back-office</small></dd></div>
+          <div><dt class="label">Stack</dt><dd><strong>Java 21 · Spring Boot 4</strong><br><small class="c-violet">Angular SSR · PostgreSQL</small></dd></div>
+        </dl>
+
+        <!-- 2. VISUEL PRINCIPAL
+             TODO : quand le site est en ligne, remplace ce bloc par une capture
+             (voir l'en-tête de projets/bibesta.html pour l'exemple) -->
+        <figure class="case-visual">
+          <div class="visual-frame media-art art-esaf" role="img" aria-label="Illustration : grille de produits du catalogue">
+            <span class="media-label">Catalogue · Back-office</span>
+            <div class="art-grid" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <span class="media-meta"><span class="dot" aria-hidden="true"></span> Rendu serveur pour le référencement</span>
+          </div>
+          <figcaption class="visual-caption">
+            <span>Illustration : le code et les écrans appartiennent au client.</span>
+            <span>Projet privé</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. CHIFFRES CLÉS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="row-head">
+          <p class="kicker"><span class="bar" aria-hidden="true"></span> En chiffres</p>
+          <span class="label">Phase 1</span>
+        </div>
+        <div class="figures">
+          <div class="figure">
+            <span class="label">Qualité</span>
+            <span class="big c-cyan">≈190</span>
+            <strong>tests côté serveur</strong>
+            <p>Sur une vraie base PostgreSQL lancée par Testcontainers.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Équipe</span>
+            <span class="big c-primary">1</span>
+            <strong>seul développeur</strong>
+            <p>De l'analyse du besoin à la mise en ligne.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Interfaces</span>
+            <span class="big">2</span>
+            <strong>sites en un</strong>
+            <p>Le site public pour les clients, le back-office pour l'équipe du magasin.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Plan</span>
+            <span class="big c-violet">3</span>
+            <strong>phases de livraison</strong>
+            <p>Vitrine d'abord, puis commande en ligne, puis fidélité et suivi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LE BESOIN ET LES OBJECTIFS -->
+    <section class="case-section">
+      <div class="wrap split">
+        <div class="split-text">
+          <p class="kicker kicker-violet"><span class="bar" aria-hidden="true"></span> Le besoin</p>
+          <h2>Être trouvé en ligne, et laisser l'équipe tenir le catalogue à jour.</h2>
+          <p>
+            Le magasin voulait présenter ses produits et ses promotions sur un site bien
+            référencé, et que ses clients puissent le joindre en un clic. L'équipe, elle,
+            devait pouvoir tout modifier sans passer par un développeur.
+          </p>
+          <p>
+            J'ai travaillé à partir d'un cahier des charges validé avec la direction. Chaque
+            décision d'architecture est consignée par écrit, et la livraison suit un plan de
+            recette qui se termine par une décision « on met en ligne / on ne met pas en ligne ».
+          </p>
+          <div class="callout">
+            <b>Une définition écrite de « terminé »</b>
+            <p>Une fonctionnalité n'est annoncée comme finie que si elle coche toutes les cases de cette définition, tests compris.</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="panel">
+            <div class="panel-head">
+              <span class="label">Objectifs</span>
+              <span class="label">Choix techniques</span>
+            </div>
+            <div class="goals">
+              <div class="goal"><b>Être référencé</b><p>Angular avec rendu serveur : les moteurs de recherche lisent des pages complètes.</p></div>
+              <div class="goal"><b>Équipe autonome</b><p>Un back-office et un guide écrit pour l'équipe du magasin.</p></div>
+              <div class="goal"><b>Base qui évolue</b><p>Chaque changement de la base est une migration Flyway versionnée.</p></div>
+              <div class="goal"><b>Tests réalistes</b><p>Testcontainers lance un vrai PostgreSQL pendant les tests, GitHub Actions les rejoue.</p></div>
+            </div>
+          </div>
+
+          <div class="terminal" role="img" aria-label="Les trois phases du projet">
+            <div class="terminal-bar">
+              <span class="lights"><i></i><i></i><i></i> &nbsp;feuille de route</span>
+              <span class="ok">Phase 1 développée</span>
+            </div>
+            <p><span class="p">&gt;</span> Phase 1 &nbsp;Vitrine : catalogue, fiches, promotions, contact <span class="c">✓</span></p>
+            <p><span class="p">&gt;</span> Phase 2 &nbsp;Commande en ligne, stock, facture</p>
+            <p><span class="p">&gt;</span> Phase 3 &nbsp;Fidélité, notifications, statistiques</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ARCHITECTURE -->
+    <section class="case-section section-tint">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Architecture</p>
+          <h2>Un serveur, deux interfaces, une base</h2>
+          <p>Le site public et le back-office partagent la même application Angular et la même API.</p>
+        </div>
+
+        <div class="layers">
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 01</span><span class="badge">Interface</span></div>
+            <h3>Angular SSR</h3>
+            <p>Pages rendues côté serveur, puis interactives dans le navigateur.</p>
+            <pre class="code"><span class="cm">// Ce que voit chacun</span>
+<span class="k">Client</span>       catalogue, fiches
+<span class="k">Client</span>       promotions, contact
+<span class="k">Équipe</span>       back-office</pre>
+            <ul class="dots">
+              <li>Bon référencement</li>
+              <li>Contact par formulaire ou WhatsApp</li>
+              <li>Accessibilité mesurée</li>
+            </ul>
+          </div>
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 02</span><span class="badge">Serveur</span></div>
+            <h3>Spring Boot 4</h3>
+            <p>API REST en Java 21.</p>
+            <pre class="code"><span class="cm">// Qualité</span>
+<span class="k">tests</span>        ≈190
+<span class="k">base</span>         PostgreSQL réel
+<span class="k">CI</span>           GitHub Actions</pre>
+            <ul class="dots">
+              <li>Mesures de performance et de charge</li>
+              <li>Revue de sécurité avant livraison</li>
+              <li>E-mails testés en local avec Mailpit</li>
+            </ul>
+          </div>
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 03</span><span class="badge">Données</span></div>
+            <h3>PostgreSQL 16</h3>
+            <p>Schéma décrit par des migrations versionnées.</p>
+            <pre class="code"><span class="cm">// Base de données</span>
+<span class="k">Flyway</span>       migrations
+<span class="k">Docker</span>       même base partout
+<span class="k">Sauvegardes</span>  procédure écrite</pre>
+            <ul class="dots">
+              <li>Historique de chaque changement</li>
+              <li>Procédures de sauvegarde et de réinstallation</li>
+              <li>Supervision documentée</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pipeline">
+          <div class="panel-head">
+            <span class="label">Méthode</span>
+            <span class="label">Du besoin à la mise en ligne</span>
+          </div>
+          <div class="steps">
+            <div class="step"><span class="label">01 Besoin</span><strong>Cahier des charges</strong><p>Écrit, versionné, validé avec la direction.</p></div>
+            <div class="step"><span class="label">02 Décisions</span><strong>Choix écrits</strong><p>Chaque décision d'architecture a sa fiche.</p></div>
+            <div class="step"><span class="label">03 Contrôle</span><strong>Tests et CI</strong><p>Les tests tournent à chaque envoi de code.</p></div>
+            <div class="step"><span class="label">04 Recette</span><strong>Go / No-Go</strong><p>Plan de recette, puis décision de mise en ligne.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FONCTIONNALITÉS CLÉS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker"><span class="bar" aria-hidden="true"></span> Fonctionnalités</p>
+          <h2>Ce que fait le site</h2>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Catalogue et promotions</h3>
+            <p class="label">Site public</p>
+            <p>Tous les produits du magasin, une fiche détaillée pour chacun et les promotions du moment.</p>
+            <div class="mini">
+              Parcours du client
+              <div class="mini-flow"><span>catalogue</span><i>→</i><span>fiche produit</span><i>→</i><span>contact</span></div>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Contact en un clic</h3>
+            <p class="label">Formulaire ou WhatsApp</p>
+            <p>Le client écrit au magasin depuis un formulaire, ou ouvre directement une conversation WhatsApp.</p>
+            <div class="mini">
+              Deux canaux
+              <div class="mini-flow"><span>formulaire</span><i>ou</i><span>WhatsApp</span></div>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 14H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 3V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 21 10h.1a2 2 0 1 1 0 4H21a1.7 1.7 0 0 0-1.6 1Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Back-office</h3>
+            <p class="label">Pour l'équipe</p>
+            <p>L'équipe gère elle-même les produits et les promotions, avec un guide écrit pour l'accompagner.</p>
+            <div class="mini">
+              Sans développeur
+              <div class="mini-flow"><span>ajouter</span><i>·</i><span>modifier</span><i>·</i><span>publier</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LIENS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="row-head">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Pour aller plus loin</p>
+        </div>
+        <div class="links">
+          <div class="link-card">
+            <span class="label">Code source</span>
+            <h3>Code privé</h3>
+            <!-- TODO : garde cette phrase seulement si le client accepte une démonstration -->
+            <p>Le code appartient au client. Je peux présenter le projet et ma démarche en entretien.</p>
+            <span class="more more-muted">Dépôt privé</span>
+          </div>
+          <div class="link-card">
+            <span class="label">Documentation</span>
+            <h3>Un projet documenté</h3>
+            <p>Cahier des charges, décisions d'architecture, plan de recette, procédures d'exploitation et guide de l'équipe.</p>
+            <span class="more more-muted">Documents internes</span>
+          </div>
+          <div class="link-card">
+            <span class="label">Une question ?</span>
+            <h3>Parlons-en</h3>
+            <p>Vous voulez savoir comment j'ai mené ce projet seul, du besoin à la livraison ?</p>
+            <a class="more" href="../index.html#contact">Me contacter <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PROJET PRÉCÉDENT / SUIVANT + CONTACT -->
+    <section class="case-section">
+      <div class="wrap">
+        <nav class="pn" aria-label="Autres projets">
+          <a href="bibesta.html">
+            <span class="label">← Projet précédent</span>
+            <strong>BIBESTA, gestion de bibliothèque</strong>
+            <span>Emprunts, réservations et amendes automatiques</span>
+          </a>
+          <a href="vtech-digest.html">
+            <span class="label">Projet suivant →</span>
+            <strong>VTECH Digest, application Android</strong>
+            <span>Ma veille quotidienne, résumée et lisible hors ligne</span>
+          </a>
+        </nav>
+
+        <div class="cta">
+          <h2>Un stage à proposer ?</h2>
+          <p>Je cherche un stage en développement web, et je prends aussi des missions en freelance. Écrivez-moi, je réponds vite.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="../index.html#contact">Me contacter <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="../index.html#projets">Voir les autres projets</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">Votre Nom</p>
+        <p class="footer-sub">Développeur Java &amp; Angular, à la recherche d'un stage.</p>
+      </div>
+      <p class="footer-copy">© <span id="annee"></span> Votre Nom</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

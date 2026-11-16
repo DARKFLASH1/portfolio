@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO : remplace « Votre Nom » et « VN » partout dans ce fichier -->
+  <title>Votre Nom, développeur Java et Angular</title>
+  <meta name="description" content="Votre Nom, développeur Java (Spring Boot) et Angular à la recherche d'un stage. Projets, compétences et contact.">
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- EN-TÊTE -->
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#accueil">
+        <span class="monogram" aria-hidden="true">VN</span>
+        <span>Votre Nom</span>
+      </a>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="#projets">Projets</a>
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary btn-small" href="#contact">Discutons</a>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="hero">
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="glow glow-b" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="pill"><span class="ping" aria-hidden="true"></span> Disponible pour un stage</p>
+          <p class="label">Portfolio · Votre Nom</p>
+          <h1>Votre <span class="accent">Nom</span></h1>
+          <p class="role">Développeur Java &amp; Angular</p>
+          <p class="lead">
+            Je développe des applications web de gestion, du serveur Spring Boot à
+            l'interface Angular, jusqu'à la mise en ligne, et des applications mobiles. Une bibliothèque, une file d'attente,
+            le catalogue d'un magasin : j'aime les logiciels que des gens utilisent tous les jours.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projets">Voir mes projets <span class="arrow-down" aria-hidden="true">↓</span></a>
+            <!-- TODO : ajoute ton CV (cv.pdf) dans ce dossier -->
+            <a class="btn btn-ghost" href="cv.pdf" download>Télécharger mon CV</a>
+          </div>
+          <div class="socials">
+            <span class="label">Réseaux</span>
+            <span class="rule" aria-hidden="true"></span>
+            <a class="icon-btn" href="https://github.com/DARKFLASH1" target="_blank" rel="noopener" aria-label="Mon GitHub">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.6 4.8 18.6 5 18.6 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            </a>
+            <!-- TODO : mets ton lien LinkedIn -->
+            <a class="icon-btn" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="Mon LinkedIn">
+              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11.5H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4V9.75Z"/></svg>
+            </a>
+            <a class="icon-btn" href="#contact" aria-label="M'écrire">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Portrait : remplace le monogramme par ta photo -->
+        <div class="portrait-wrap">
+          <div class="portrait-glow" aria-hidden="true"></div>
+          <figure class="portrait">
+            <!-- TODO : ajoute images/photo.webp puis remplace le <div> ci-dessous par :
+                 <img src="images/photo.webp" alt="Portrait de Votre Nom" width="600" height="600"> -->
+            <div class="portrait-placeholder" aria-hidden="true">VN</div>
+            <figcaption class="portrait-badge">
+              <span><span class="dot" aria-hidden="true"></span> Java · Spring Boot · Angular</span>
+              <span class="accent">5 projets</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="section section-tint">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker"><span class="bar" aria-hidden="true"></span> Mes réalisations</p>
+            <h2>Projets récents</h2>
+          </div>
+          <p class="section-lead">
+            Cinq applications construites en 2026 : web, mobile, pour un client,
+            en équipe ou pour moi. Du serveur à l'interface, jusqu'à la mise en ligne.
+          </p>
+        </div>
+
+        <div class="projects">
+          <!-- BIBESTA -->
+          <article class="card project">
+            <a class="media media-shot" href="projets/bibesta.html" aria-label="Voir le projet BIBESTA">
+              <img src="images/bibesta-catalogue.webp" width="1440" height="900" loading="lazy"
+                   alt="Catalogue des livres de BIBESTA, avec la recherche et les fiches de trois romans">
+              <span class="media-tag">Capture réelle</span>
+            </a>
+            <h3>BIBESTA, gestion de bibliothèque</h3>
+            <p>
+              Livres, exemplaires, emprunts et réservations. Un retard crée une amende
+              automatiquement, et un livre déjà sorti place le lecteur en file d'attente.
+              Quatre types de comptes, chacun avec son quota. Une centaine de tests côté serveur.
+            </p>
+            <ul class="chips">
+              <li>Java 17</li><li>Spring Boot 3</li><li>Angular</li><li>MySQL</li><li>Docker</li>
+            </ul>
+            <div class="card-foot">
+              <a class="more" href="projets/bibesta.html">Voir le projet <span aria-hidden="true">→</span></a>
+              <span class="year">2026</span>
+            </div>
+          </article>
+
+          <!-- ESAF -->
+          <article class="card project">
+            <div class="media media-art art-esaf" aria-hidden="true">
+              <span class="media-label">Catalogue · Back-office</span>
+              <div class="art-grid">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <span class="media-meta"><span class="dot"></span> Rendu serveur pour le référencement</span>
+            </div>
+            <h3>ESAF, site d'un magasin</h3>
+            <p>
+              Catalogue, fiches produit et promotions ; le client contacte le magasin par
+              formulaire ou WhatsApp. Un back-office permet à l'équipe de tout gérer.
+              Seul développeur, à partir d'un cahier des charges validé avec la direction.
+              Près de 190 tests côté serveur.
+            </p>
+            <ul class="chips">
+              <li>Java 21</li><li>Spring Boot 4</li><li>Angular SSR</li><li>PostgreSQL</li>
+            </ul>
+            <div class="card-foot">
+              <a class="more" href="projets/esaf.html">Voir le projet <span aria-hidden="true">→</span></a>
+              <span class="year">2026 · en cours</span>
+            </div>
+          </article>
+
+          <!-- VTECH -->
+          <article class="card project">
+            <div class="media media-art art-vtech" aria-hidden="true">
+              <span class="media-label">Digest du matin</span>
+              <div class="art-lines">
+                <span style="--w:92%"></span><span style="--w:70%"></span><span style="--w:84%"></span><span style="--w:56%"></span>
+              </div>
+              <span class="media-meta"><span class="dot"></span> 20 articles résumés chaque jour</span>
+            </div>
+            <h3>VTECH Digest, application Android</h3>
+            <p>
+              Ma veille quotidienne : une vingtaine d'articles tech, Burkina Faso et monde
+              résumés en français, plus une note Java ou DevOps à retenir. Le serveur Java
+              tourne seul sur GitHub Actions ; l'application Flutter fonctionne hors ligne.
+            </p>
+            <ul class="chips">
+              <li>Java 21</li><li>Flutter</li><li>GitHub Actions</li><li>SQLite</li>
+            </ul>
+            <div class="card-foot">
+              <a class="more" href="projets/vtech-digest.html">Voir le projet <span aria-hidden="true">→</span></a>
+              <span class="year">2026</span>
+            </div>
+          </article>
+
+          <!-- AFRO_LAND -->
+          <article class="card project">
+            <div class="media media-art art-afro" aria-hidden="true">
+              <span class="media-label">Carte · Quiz · 54 pays</span>
+              <div class="art-map">
+                <span style="--x:30%;--y:22%"></span><span style="--x:52%;--y:30%"></span><span style="--x:22%;--y:55%"></span>
+                <span style="--x:45%;--y:62%"></span><span style="--x:66%;--y:48%"></span><span style="--x:58%;--y:80%"></span>
+                <span class="me" style="--x:38%;--y:44%"></span>
+              </div>
+              <span class="media-meta"><span class="dot"></span> Géolocalisation sur Android</span>
+            </div>
+            <h3>AFRO_LAND, application mobile</h3>
+            <p>
+              Pour découvrir l'Afrique : une carte interactive où chaque pays est coloré
+              selon sa région, une fiche pour chacun des 54 pays, une recherche qui
+              tolère les accents oubliés, et un quiz de 10 questions tirées au hasard.
+            </p>
+            <ul class="chips">
+              <li>Ionic</li><li>Angular 20</li><li>Capacitor</li><li>Leaflet</li><li>Android</li>
+            </ul>
+            <div class="card-foot">
+              <a class="more" href="projets/afro-land.html">Voir le projet <span aria-hidden="true">→</span></a>
+              <span class="year">2026</span>
+            </div>
+          </article>
+
+          <!-- FILE D'ATTENTE -->
+          <article class="card project">
+            <div class="media media-art art-ticket" aria-hidden="true">
+              <span class="media-label">Écran de la salle d'attente</span>
+              <div class="art-ticket-main">
+                <span class="ticket-no">A-042</span>
+                <span class="ticket-to">→ Guichet 3</span>
+              </div>
+              <span class="media-meta"><span class="dot"></span> Mise à jour toutes les 3 secondes</span>
+            </div>
+            <h3>Gestion de file d'attente</h3>
+            <p>
+              Pour une banque, un hôpital ou une mairie : le client prend un ticket selon
+              le service, l'agent appelle le suivant, et un écran affiche en direct le
+              ticket en cours. Projet tutoré à sept, où j'étais chef de projet et développeur.
+            </p>
+            <ul class="chips">
+              <li>PHP 8</li><li>MySQL</li><li>JavaScript</li><li>Travail en équipe</li>
+            </ul>
+            <div class="card-foot">
+              <a class="more" href="projets/file-attente.html">Voir le projet <span aria-hidden="true">→</span></a>
+              <span class="year">2026</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- À PROPOS + COMPÉTENCES -->
+    <section id="apropos" class="section">
+      <div class="wrap about-grid">
+        <div class="about-text">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Parcours</p>
+          <h2>À propos</h2>
+          <!-- TODO : ajoute ta formation (école, niveau, année) et la ville -->
+          <p class="lead">
+            Je partage mon temps entre le serveur et l'interface, et j'aime m'occuper de ce
+            qui vient après le code : les tests, le déploiement, les sauvegardes.
+          </p>
+          <p>
+            Avant de dire qu'un projet est prêt, je le relis comme si quelqu'un d'autre l'avait
+            écrit : mots de passe oubliés dans le code, accès mal protégés, routes de test.
+            Je classe ce que je trouve de P0 (bloquant) à P3 (confort), puis je corrige dans cet ordre.
+          </p>
+          <p>
+            Ma formation m'a aussi fait toucher à l'administration système et réseau :
+            je monte des infrastructures en simulation avec des machines virtuelles,
+            Cisco Packet Tracer et GNS3. En ce moment j'apprends le DevOps en public, sur
+            <a href="https://github.com/DARKFLASH1/devops-journey" target="_blank" rel="noopener">devops-journey</a>.
+          </p>
+          <p>
+            Je travaille aussi avec des agents d'IA, et je les cadre : consignes de projet,
+            agents spécialisés pour relire la base de données ou traquer les erreurs
+            silencieuses. Ils me font gagner du temps ; je relis et je teste tout ce qu'ils écrivent.
+          </p>
+          <p>À côté : anime, mangas et jeux vidéo.</p>
+
+          <dl class="stats">
+            <div><dt>Applications construites</dt><dd class="c-primary">5</dd></div>
+            <div><dt>Tests automatisés écrits</dt><dd class="c-cyan">290+</dd></div>
+            <div><dt>Projet pour un client</dt><dd class="c-violet">1</dd></div>
+            <div><dt>Projet en équipe de 7</dt><dd>1</dd></div>
+          </dl>
+        </div>
+
+        <div id="competences" class="skills">
+          <p class="label label-primary">Ce que j'utilise au quotidien</p>
+          <h3>Stack &amp; compétences</h3>
+
+          <div class="skill-group">
+            <p class="skill-title"><span class="sq sq-cyan" aria-hidden="true"></span> Serveur</p>
+            <ul class="chips">
+              <li>Java 17 / 21</li><li>Spring Boot</li><li>Spring Security + JWT</li><li>JPA / Hibernate</li><li>API REST</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <p class="skill-title"><span class="sq sq-primary" aria-hidden="true"></span> Interface</p>
+            <ul class="chips">
+              <li>Angular</li><li>TypeScript</li><li>Rendu serveur (SSR)</li><li>PHP</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <p class="skill-title"><span class="sq sq-cyan" aria-hidden="true"></span> Mobile</p>
+            <ul class="chips">
+              <li>Flutter</li><li>Ionic + Capacitor</li><li>Android</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <p class="skill-title"><span class="sq sq-violet" aria-hidden="true"></span> Données</p>
+            <ul class="chips">
+              <li>MySQL</li><li>PostgreSQL</li><li>Flyway</li><li>SQLite</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <p class="skill-title"><span class="sq sq-white" aria-hidden="true"></span> Tests et mise en ligne</p>
+            <ul class="chips">
+              <li>JUnit / Mockito</li><li>Testcontainers</li><li>Docker</li><li>GitHub Actions</li><li>Caddy / Nginx</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <p class="skill-title"><span class="sq sq-primary" aria-hidden="true"></span> Système et réseau</p>
+            <ul class="chips">
+              <li>Linux</li><li>Machines virtuelles</li><li>Cisco Packet Tracer</li><li>GNS3</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <p class="skill-title"><span class="sq sq-violet" aria-hidden="true"></span> Développement assisté par IA</p>
+            <ul class="chips">
+              <li>Claude Code</li><li>Agents spécialisés</li><li>Skills</li><li>Consignes de projet (AGENTS.md)</li><li>Revue du code généré</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-tint">
+      <div class="glow glow-c" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="section-head section-head-left">
+          <div>
+            <p class="kicker"><span class="bar" aria-hidden="true"></span> Contact</p>
+            <h2>Un stage à proposer ?</h2>
+            <!-- TODO : précise la durée, la date de début et la ville du stage recherché -->
+            <p class="section-lead">
+              Je cherche un stage en développement web. Je prends aussi des missions en
+              freelance. Écrivez-moi, je réponds vite.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-card">
+            <!-- TODO : remplace l'adresse e-mail (2 endroits) -->
+            <p class="label">E-mail</p>
+            <a class="mail" href="mailto:votre.email@exemple.com">votre.email@exemple.com</a>
+            <div class="actions">
+              <a class="btn btn-primary" href="mailto:votre.email@exemple.com?subject=Proposition%20de%20stage">Écrire un e-mail <span aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="cv.pdf" download>Mon CV (PDF)</a>
+            </div>
+          </div>
+
+          <ul class="card contact-list">
+            <li>
+              <span class="icon-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+              </span>
+              <!-- TODO : ta ville -->
+              <div><p class="label">Localisation</p><p>Votre ville · sur place ou à distance</p></div>
+            </li>
+            <li>
+              <span class="icon-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              <div><p class="label">Délai de réponse</p><p>Sous 24 heures</p></div>
+            </li>
+            <li>
+              <span class="icon-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
+              </span>
+              <div><p class="label">Code</p><p><a href="https://github.com/DARKFLASH1" target="_blank" rel="noopener">github.com/DARKFLASH1</a></p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">Votre Nom</p>
+        <p class="footer-sub">Développeur Java &amp; Angular, à la recherche d'un stage.</p>
+      </div>
+      <p class="footer-copy">© <span id="annee"></span> Votre Nom</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

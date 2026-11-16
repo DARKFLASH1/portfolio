@@ -1,0 +1,44 @@
+// Année du pied de page
+document.getElementById('annee').textContent = new Date().getFullYear();
+
+// Apparition des blocs au défilement, en léger décalage dans une même rangée
+// (accueil et pages projet)
+const blocs = document.querySelectorAll(
+  '.section-head, .project, .about-text > *, .skills, .contact-card, .contact-list, ' +
+  '.figure, .split-text, .panel, .terminal, .block-head, .layer, .pipeline, .feature, .link-card, .pn, .cta'
+);
+if ('IntersectionObserver' in window) {
+  const observateur = new IntersectionObserver((entrees) => {
+    entrees.forEach((entree) => {
+      if (entree.isIntersecting) {
+        entree.target.classList.add('visible');
+        observateur.unobserve(entree.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+
+  document.querySelectorAll('.project').forEach((carte, i) => {
+    carte.style.setProperty('--delay', `${(i % 2) * 0.1}s`);
+  });
+  // Cartes en rangée : chacune apparaît un peu après sa voisine
+  document.querySelectorAll('.figures, .layers, .features, .links').forEach((rangee) => {
+    [...rangee.children].forEach((carte, i) => carte.style.setProperty('--delay', `${i * 0.08}s`));
+  });
+  blocs.forEach((bloc) => {
+    bloc.classList.add('reveal');
+    observateur.observe(bloc);
+  });
+}
+
+// Lien du menu actif selon la section affichée (seulement les liens internes « #… »)
+const liens = [...document.querySelectorAll('.menu a')].filter((a) => a.getAttribute('href').startsWith('#'));
+const cibles = liens.map((a) => document.querySelector(a.getAttribute('href')));
+if ('IntersectionObserver' in window && liens.length) {
+  const suivi = new IntersectionObserver((entrees) => {
+    entrees.forEach((entree) => {
+      if (!entree.isIntersecting) return;
+      liens.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === `#${entree.target.id}`));
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  cibles.forEach((c) => c && suivi.observe(c));
+}

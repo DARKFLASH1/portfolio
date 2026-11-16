@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestion de file d'attente · Votre Nom</title>
+  <meta name="description" content="Application web de gestion de file d'attente en PHP 8 et MySQL : tickets par service, appel par l'agent, écran de salle d'attente en direct. Projet tutoré en équipe de sept.">
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../projet.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- EN-TÊTE (identique sur les 5 pages projet) -->
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="top-left">
+        <a class="brand" href="../index.html">
+          <span class="monogram" aria-hidden="true">VN</span>
+          <span>Votre Nom</span>
+        </a>
+        <span class="top-sep" aria-hidden="true"></span>
+        <a class="top-back" href="../index.html#projets">← Retour aux projets</a>
+      </div>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="../index.html#projets" aria-current="page">Projets</a>
+        <a href="../index.html#apropos">À propos</a>
+        <a href="../index.html#competences">Compétences</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary btn-small" href="../index.html#contact">Discutons</a>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- 1. EN-TÊTE DU PROJET -->
+    <section class="case-head">
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="crumbs">
+          <a class="back" href="../index.html#projets">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Retour aux projets
+          </a>
+          <div class="badges">
+            <span class="badge badge-live"><span class="ping" aria-hidden="true"></span> Travail en équipe</span>
+            <span class="badge">Projet tutoré</span>
+          </div>
+        </div>
+
+        <p class="case-kicker"><span class="num">05 / Application web</span><span class="when">2026</span></p>
+        <h1 class="case-title">Gestion de <span class="accent">file d'attente</span></h1>
+        <p class="case-lead">
+          Pour une banque, un hôpital ou une mairie : le client prend un ticket selon le service,
+          l'agent appelle le suivant, et un écran affiche en direct le ticket en cours.
+          Projet tutoré à sept, où j'étais chef de projet et développeur.
+        </p>
+
+        <dl class="meta-strip">
+          <div><dt class="label">Rôle</dt><dd><strong>Chef de projet</strong><br><small class="c-primary">et développeur</small></dd></div>
+          <div><dt class="label">Équipe</dt><dd><strong>7 personnes</strong><br><small>Projet tutoré</small></dd></div>
+          <div><dt class="label">Année</dt><dd><strong>2026</strong><br><small class="c-cyan">Projet de formation</small></dd></div>
+          <div><dt class="label">Plateforme</dt><dd><strong>Web</strong><br><small>Apache · PHP</small></dd></div>
+          <div><dt class="label">Stack</dt><dd><strong>PHP 8 · MySQL</strong><br><small class="c-violet">JavaScript</small></dd></div>
+        </dl>
+
+        <!-- 2. VISUEL PRINCIPAL
+             TODO : remplace ce bloc par une capture de l'écran de la salle d'attente
+             (voir l'en-tête de projets/bibesta.html pour l'exemple) -->
+        <figure class="case-visual">
+          <div class="visual-frame media-art art-ticket" role="img" aria-label="Illustration : écran de salle d'attente, ticket A-042 appelé au guichet 3">
+            <span class="media-label">Écran de la salle d'attente</span>
+            <div class="art-ticket-main" aria-hidden="true">
+              <span class="ticket-no">A-042</span>
+              <span class="ticket-to">→ Guichet 3</span>
+            </div>
+            <span class="media-meta"><span class="dot" aria-hidden="true"></span> Mise à jour toutes les 3 secondes</span>
+          </div>
+          <figcaption class="visual-caption">
+            <span>Illustration de l'écran public : le ticket appelé et son guichet.</span>
+            <span>Grand écran de la salle</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. CHIFFRES CLÉS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="row-head">
+          <p class="kicker"><span class="bar" aria-hidden="true"></span> En chiffres</p>
+          <span class="label">Le projet</span>
+        </div>
+        <div class="figures">
+          <div class="figure">
+            <span class="label">Équipe</span>
+            <span class="big c-primary">7</span>
+            <strong>personnes</strong>
+            <p>J'organisais le travail de l'équipe tout en développant.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Interfaces</span>
+            <span class="big c-cyan">4</span>
+            <strong>espaces distincts</strong>
+            <p>Client, agent, administrateur et écran de la salle d'attente.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Direct</span>
+            <span class="big">3 s</span>
+            <strong>entre deux mises à jour</strong>
+            <p>L'écran public se rafraîchit seul, sans action de personne.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Données</span>
+            <span class="big c-violet">6</span>
+            <strong>tables MySQL</strong>
+            <p>Administrateurs, agents, services, guichets, tickets et statistiques.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LE BESOIN ET LES OBJECTIFS -->
+    <section class="case-section">
+      <div class="wrap split">
+        <div class="split-text">
+          <p class="kicker kicker-violet"><span class="bar" aria-hidden="true"></span> Le besoin</p>
+          <h2>Mettre fin aux files d'attente gérées à la main.</h2>
+          <p>
+            Dans les lieux qui accueillent du public, une file gérée à la main crée du désordre,
+            des disputes sur l'ordre de passage et beaucoup de temps perdu.
+          </p>
+          <p>
+            Notre application distribue des tickets numérotés selon le service choisi, oriente
+            chaque client vers le bon guichet et affiche en direct qui est appelé. Plusieurs
+            files tournent en même temps, une par service.
+          </p>
+          <div class="callout">
+            <b>Chef de projet et développeur</b>
+            <p>Répartir le travail entre sept personnes, suivre l'avancement, et coder en même temps.</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="panel">
+            <div class="panel-head">
+              <span class="label">Objectifs</span>
+              <span class="label">Pour chaque acteur</span>
+            </div>
+            <div class="goals">
+              <div class="goal"><b>Client</b><p>Un ticket en un clic, avec sa position dans la file et le nombre de personnes devant lui.</p></div>
+              <div class="goal"><b>Agent</b><p>Appeler le suivant, en tenant compte des priorités, puis clôturer le ticket.</p></div>
+              <div class="goal"><b>Administrateur</b><p>Créer les services et assigner les agents aux guichets.</p></div>
+              <div class="goal"><b>Salle d'attente</b><p>Un écran qui montre le ticket en cours, les suivants et les derniers servis.</p></div>
+            </div>
+          </div>
+
+          <div class="terminal" role="img" aria-label="Cycle de vie d'un ticket">
+            <div class="terminal-bar">
+              <span class="lights"><i></i><i></i><i></i> &nbsp;cycle d'un ticket</span>
+              <span class="ok">ticket.statut</span>
+            </div>
+            <p><span class="p">en attente</span> &nbsp;le client tire son ticket</p>
+            <p><span class="p">en cours</span> &nbsp;&nbsp;&nbsp;l'agent appelle le client</p>
+            <p><span class="p">terminé</span> &nbsp;&nbsp;&nbsp;&nbsp;l'agent clôture le ticket</p>
+            <p class="ok-line">&gt; L'écran de la salle suit ces changements en direct.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ARCHITECTURE -->
+    <section class="case-section section-tint">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Architecture</p>
+          <h2>Un point d'entrée, quatre interfaces</h2>
+          <p>Une seule page d'accueil où l'on choisit son rôle, puis des pages PHP qui partagent la même base MySQL.</p>
+        </div>
+
+        <div class="layers">
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 01</span><span class="badge">Interfaces</span></div>
+            <h3>Pages PHP</h3>
+            <p>Une page par rôle, depuis <code>index.php</code>.</p>
+            <pre class="code"><span class="cm">// pages/</span>
+<span class="k">user.php</span>       client
+<span class="k">gestion.php</span>    agent
+<span class="k">admin.php</span>      administrateur
+<span class="k">ecran.php</span>      salle d'attente</pre>
+            <ul class="dots">
+              <li>Une feuille de style commune</li>
+              <li>Connexions séparées agent et administrateur</li>
+              <li>Validation du formulaire d'inscription</li>
+            </ul>
+          </div>
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 02</span><span class="badge">Direct</span></div>
+            <h3>JavaScript</h3>
+            <p>L'écran public se met à jour tout seul.</p>
+            <pre class="code"><span class="cm">// assets/js/ecran.js</span>
+<span class="k">toutes les 3 s</span>
+  ticket en cours
+  3 prochains tickets
+  3 derniers servis</pre>
+            <ul class="dots">
+              <li>Horloge et date en direct</li>
+              <li>Un affichage par service</li>
+              <li>Aucune action nécessaire dans la salle</li>
+            </ul>
+          </div>
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 03</span><span class="badge">Données</span></div>
+            <h3>MySQL</h3>
+            <p>Six tables, dont l'historique des tickets.</p>
+            <pre class="code"><span class="cm">// base « gestion »</span>
+<span class="k">service</span>  ─  <span class="k">guichet</span>
+<span class="k">agent</span>    ─  <span class="k">guichet</span>
+<span class="k">ticket</span>   statut, horaires
+<span class="k">statistique</span></pre>
+            <ul class="dots">
+              <li>Guichet créé avec chaque service</li>
+              <li>Horodatage de chaque ticket</li>
+              <li>Dossier de configuration fermé au web</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pipeline">
+          <div class="panel-head">
+            <span class="label">Parcours d'un client</span>
+            <span class="label">Du ticket au guichet</span>
+          </div>
+          <div class="steps">
+            <div class="step"><span class="label">01 Borne</span><strong>Choisir le service</strong><p>Le ticket numéroté sort tout de suite.</p></div>
+            <div class="step"><span class="label">02 Attente</span><strong>Sa place dans la file</strong><p>Position et nombre de personnes devant.</p></div>
+            <div class="step"><span class="label">03 Appel</span><strong>L'agent appelle</strong><p>L'écran affiche le numéro et le guichet.</p></div>
+            <div class="step"><span class="label">04 Guichet</span><strong>Ticket terminé</strong><p>L'agent clôture, la file avance.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FONCTIONNALITÉS CLÉS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker"><span class="bar" aria-hidden="true"></span> Fonctionnalités</p>
+          <h2>Ce que fait l'application</h2>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a3 3 0 0 0 0 6v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a3 3 0 0 0 0-6V7Z M14 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Tickets par service</h3>
+            <p class="label">Client</p>
+            <p>Le client choisit son service et reçoit un ticket : numéro, guichet, heure d'arrivée, position dans la file.</p>
+            <div class="mini">
+              <div class="mini-row"><span>Ticket A-042</span><b>Guichet 3</b></div>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Appel du suivant</h3>
+            <p class="label">Agent</p>
+            <p>Un bouton appelle le prochain client en tenant compte des priorités ; un autre clôture le ticket. L'agent voit tous les tickets de son service.</p>
+            <div class="mini">
+              Statuts
+              <div class="mini-flow"><span>en attente</span><i>→</i><span>en cours</span><i>→</i><span>terminé</span></div>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20h8M12 16v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Écran de la salle</h3>
+            <p class="label">Affichage public</p>
+            <p>Le ticket en cours pour chaque service, les trois suivants et les trois derniers servis, avec l'heure et la date.</p>
+            <div class="mini">
+              <div class="mini-row"><span>Rafraîchissement</span><b>3 s</b></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LIENS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="row-head">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Pour aller plus loin</p>
+        </div>
+        <div class="links">
+          <div class="link-card">
+            <span class="label">Code source</span>
+            <h3>Dépôt privé</h3>
+            <!-- TODO : avant de rendre ce dépôt public, retire les identifiants de test du README -->
+            <p>Le dépôt est privé : c'est un travail d'équipe réalisé dans le cadre de ma formation.</p>
+            <span class="more more-muted">Dépôt privé</span>
+          </div>
+          <div class="link-card">
+            <span class="label">Gestion de projet</span>
+            <h3>Mon rôle de chef de projet</h3>
+            <p>Répartition des tâches, suivi de l'équipe et intégration du travail de chacun.</p>
+            <span class="more more-muted">À raconter en entretien</span>
+          </div>
+          <div class="link-card">
+            <span class="label">Une question ?</span>
+            <h3>Parlons-en</h3>
+            <p>Comment on organise sept personnes sur un même code ? Je vous raconte.</p>
+            <a class="more" href="../index.html#contact">Me contacter <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PROJET PRÉCÉDENT / SUIVANT + CONTACT -->
+    <section class="case-section">
+      <div class="wrap">
+        <nav class="pn" aria-label="Autres projets">
+          <a href="afro-land.html">
+            <span class="label">← Projet précédent</span>
+            <strong>AFRO_LAND, application mobile</strong>
+            <span>Carte interactive, fiches pays et quiz sur l'Afrique</span>
+          </a>
+          <a href="bibesta.html">
+            <span class="label">Projet suivant →</span>
+            <strong>BIBESTA, gestion de bibliothèque</strong>
+            <span>Emprunts, réservations et amendes automatiques</span>
+          </a>
+        </nav>
+
+        <div class="cta">
+          <h2>Un stage à proposer ?</h2>
+          <p>Je cherche un stage en développement web, et je prends aussi des missions en freelance. Écrivez-moi, je réponds vite.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="../index.html#contact">Me contacter <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="../index.html#projets">Voir les autres projets</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">Votre Nom</p>
+        <p class="footer-sub">Développeur Java &amp; Angular, à la recherche d'un stage.</p>
+      </div>
+      <p class="footer-copy">© <span id="annee"></span> Votre Nom</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

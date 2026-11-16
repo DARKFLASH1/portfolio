@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BIBESTA, gestion de bibliothèque · Votre Nom</title>
+  <meta name="description" content="BIBESTA : application de gestion de bibliothèque en Java 17, Spring Boot 3, Angular et MySQL. Emprunts, réservations, amendes automatiques et quatre types de comptes.">
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../projet.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- EN-TÊTE (identique sur les 5 pages projet) -->
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="top-left">
+        <a class="brand" href="../index.html">
+          <span class="monogram" aria-hidden="true">VN</span>
+          <span>Votre Nom</span>
+        </a>
+        <span class="top-sep" aria-hidden="true"></span>
+        <a class="top-back" href="../index.html#projets">← Retour aux projets</a>
+      </div>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="../index.html#projets" aria-current="page">Projets</a>
+        <a href="../index.html#apropos">À propos</a>
+        <a href="../index.html#competences">Compétences</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary btn-small" href="../index.html#contact">Discutons</a>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- 1. EN-TÊTE DU PROJET -->
+    <section class="case-head">
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="crumbs">
+          <a class="back" href="../index.html#projets">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Retour aux projets
+          </a>
+          <div class="badges">
+            <span class="badge badge-live"><span class="ping" aria-hidden="true"></span> Code public</span>
+            <span class="badge">Application web</span>
+          </div>
+        </div>
+
+        <p class="case-kicker"><span class="num">01 / Application de gestion</span><span class="when">2026</span></p>
+        <h1 class="case-title">BIBESTA, <span class="accent">gestion de bibliothèque</span></h1>
+        <p class="case-lead">
+          Une application complète pour faire tourner une bibliothèque : livres, exemplaires,
+          emprunts, réservations et amendes. Le serveur applique lui-même les règles, et chaque
+          type de compte n'accède qu'à ce qui le concerne.
+        </p>
+
+        <!-- TODO : vérifie « Rôle » et « Cadre » (projet personnel ? de formation ?) -->
+        <dl class="meta-strip">
+          <div><dt class="label">Rôle</dt><dd><strong>Développeur full stack</strong><br><small class="c-primary">Du serveur à l'interface</small></dd></div>
+          <div><dt class="label">Cadre</dt><dd><strong>Projet personnel</strong><br><small>Seul développeur</small></dd></div>
+          <div><dt class="label">Année</dt><dd><strong>2026</strong><br><small class="c-cyan">Code public sur GitHub</small></dd></div>
+          <div><dt class="label">Plateforme</dt><dd><strong>Web</strong><br><small>Livré avec Docker</small></dd></div>
+          <div><dt class="label">Stack</dt><dd><strong>Java 17 · Spring Boot 3</strong><br><small class="c-violet">Angular · MySQL</small></dd></div>
+        </dl>
+
+        <!-- 2. VISUEL PRINCIPAL -->
+        <figure class="case-visual">
+          <a class="visual-frame" href="../images/bibesta-catalogue.webp" target="_blank" aria-label="Agrandir la capture du catalogue">
+            <span class="hud hud-left"><span class="dot" aria-hidden="true"></span> Capture réelle</span>
+            <span class="hud hud-right">Angular · Spring Boot</span>
+            <img src="../images/bibesta-catalogue.webp" width="1440" height="900"
+                 alt="Catalogue des livres de BIBESTA, avec la recherche et les fiches de trois romans">
+          </a>
+          <figcaption class="visual-caption">
+            <span>Le catalogue : recherche et fiches des livres disponibles.</span>
+            <span>Cliquer pour agrandir</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. CHIFFRES CLÉS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="row-head">
+          <p class="kicker"><span class="bar" aria-hidden="true"></span> En chiffres</p>
+          <span class="label">D'après le code du dépôt</span>
+        </div>
+        <div class="figures">
+          <div class="figure">
+            <span class="label">Comptes</span>
+            <span class="big c-primary">4</span>
+            <strong>types d'utilisateurs</strong>
+            <p>Bibliothécaire, étudiant, enseignant et public, chacun avec son quota d'emprunts.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Qualité</span>
+            <span class="big c-cyan">≈100</span>
+            <strong>tests côté serveur</strong>
+            <p>JUnit 5 et Mockito sur la logique métier, H2 en mémoire pour les tests.</p>
+          </div>
+          <div class="figure">
+            <span class="label">API</span>
+            <span class="big">12</span>
+            <strong>contrôleurs REST</strong>
+            <p>Une API sous <code>/api</code>, avec pagination côté serveur sur les listes principales.</p>
+          </div>
+          <div class="figure">
+            <span class="label">Données</span>
+            <span class="big c-violet">9</span>
+            <strong>entités gérées</strong>
+            <p>Livres, exemplaires, emprunts, réservations, amendes, paiements, abonnements, notifications, utilisateurs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LE BESOIN ET LES OBJECTIFS -->
+    <section class="case-section">
+      <div class="wrap split">
+        <div class="split-text">
+          <p class="kicker kicker-violet"><span class="bar" aria-hidden="true"></span> Le besoin</p>
+          <h2>Savoir à tout moment qui a quel livre, et qui attend son tour.</h2>
+          <p>
+            BIBESTA réunit le catalogue, les exemplaires physiques et tous leurs mouvements.
+            Le serveur applique les règles : quota d'emprunts selon le type de compte, amende
+            dès qu'un retour est en retard, file d'attente quand un livre est déjà sorti.
+          </p>
+          <p>
+            Aucun secret n'est écrit dans le code : mots de passe de la base et clé JWT viennent
+            de variables d'environnement, et l'application refuse de démarrer s'ils manquent.
+            La page de connexion limite le nombre d'essais contre les attaques par force brute.
+          </p>
+          <div class="callout">
+            <b>Les règles vivent côté serveur</b>
+            <p>Quotas et amendes sont calculés par l'API, pas par l'interface : impossible de les contourner en modifiant la page.</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="panel">
+            <div class="panel-head">
+              <span class="label">Objectifs</span>
+              <span class="label">Ce que le code garantit</span>
+            </div>
+            <div class="goals">
+              <div class="goal"><b>Règles automatiques</b><p>Amendes, quotas et file d'attente gérés par le serveur, sans action manuelle.</p></div>
+              <div class="goal"><b>Accès par rôle</b><p>Spring Security côté API, gardes Angular côté interface : chacun ne voit que ses écrans.</p></div>
+              <div class="goal"><b>Listes paginées</b><p>Le serveur ne renvoie qu'une page à la fois : l'application reste rapide avec un gros catalogue.</p></div>
+              <div class="goal"><b>Zéro secret en dur</b><p>Configuration par variables d'environnement, base non exposée hors du réseau Docker.</p></div>
+            </div>
+          </div>
+
+          <div class="terminal" role="img" aria-label="Commandes pour lancer le projet avec Docker">
+            <div class="terminal-bar">
+              <span class="lights"><i></i><i></i><i></i> &nbsp;lancer le projet</span>
+              <span class="ok">docker compose</span>
+            </div>
+            <p><span class="p">$</span> cp .env.example .env</p>
+            <p><span class="p">$</span> docker compose up --build</p>
+            <p><span class="p">&gt;</span> Interface &nbsp;<span class="c">http://localhost:4200</span></p>
+            <p><span class="p">&gt;</span> API &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c">http://localhost:8080/api</span></p>
+            <p class="ok-line">&gt; MySQL reste sur le réseau Docker interne.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ARCHITECTURE -->
+    <section class="case-section section-tint">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Architecture</p>
+          <h2>Trois couches, un rôle chacune</h2>
+          <p>L'interface Angular appelle l'API Spring Boot, qui est la seule à parler à la base MySQL.</p>
+        </div>
+
+        <div class="layers">
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 01</span><span class="badge">Interface</span></div>
+            <h3>Angular</h3>
+            <p>Composants autonomes, TypeScript strict, rendu serveur.</p>
+            <pre class="code"><span class="cm">// Protection des écrans</span>
+<span class="k">auth.guard</span>         connecté ?
+<span class="k">role.guard</span>         bon rôle ?
+<span class="k">auth.interceptor</span>   ajoute le jeton
+<span class="k">error.interceptor</span>  erreurs centralisées</pre>
+            <ul class="dots">
+              <li>Design system en tokens SCSS</li>
+              <li>Tests Vitest sur services et gardes</li>
+              <li>Dialogue de confirmation utilisable au clavier</li>
+            </ul>
+          </div>
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 02</span><span class="badge">Serveur</span></div>
+            <h3>Spring Boot</h3>
+            <p>API REST sous <code>/api</code>, sécurisée par JWT.</p>
+            <pre class="code"><span class="cm">// com.bibliotheque.bibesta</span>
+<span class="k">controller/</span>   12 contrôleurs REST
+<span class="k">service/</span>      règles métier
+<span class="k">repository/</span>   Spring Data JPA
+<span class="k">security/</span>     JWT, limite d'essais</pre>
+            <ul class="dots">
+              <li>Spring Security + JWT</li>
+              <li>Gestion des erreurs centralisée</li>
+              <li>Tests JUnit 5 + Mockito</li>
+            </ul>
+          </div>
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">Couche 03</span><span class="badge">Données</span></div>
+            <h3>MySQL</h3>
+            <p>Schéma généré par Hibernate à partir des entités.</p>
+            <pre class="code"><span class="cm">// model/</span>
+<span class="k">Livre</span>, <span class="k">Exemplaire</span>
+<span class="k">Emprunt</span>, <span class="k">Reservation</span>
+<span class="k">Amende</span>, <span class="k">Paiement</span>
+<span class="k">Abonnement</span>, <span class="k">Notification</span></pre>
+            <ul class="dots">
+              <li>MySQL 8.4, H2 pour les tests</li>
+              <li>DTO entre l'API et les entités</li>
+              <li>Base non exposée à l'extérieur</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pipeline">
+          <div class="panel-head">
+            <span class="label">Du code à la mise en ligne</span>
+            <span class="label">Une commande</span>
+          </div>
+          <div class="steps">
+            <div class="step"><span class="label">01 Code</span><strong>Java + Angular</strong><p>Serveur et interface dans le même dépôt.</p></div>
+            <div class="step"><span class="label">02 Tests</span><strong>JUnit · Vitest</strong><p>Logique métier, services et gardes testés.</p></div>
+            <div class="step"><span class="label">03 Images</span><strong>Docker</strong><p>Spring Boot d'un côté, Nginx pour l'interface de l'autre.</p></div>
+            <div class="step"><span class="label">04 Lancement</span><strong>Docker Compose</strong><p>Base, API et interface démarrent ensemble.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FONCTIONNALITÉS CLÉS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker"><span class="bar" aria-hidden="true"></span> Fonctionnalités</p>
+          <h2>Ce que fait l'application</h2>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Amendes automatiques</h3>
+            <p class="label">Règle métier</p>
+            <p>Quand un emprunt dépasse sa date de retour, le serveur crée l'amende. Son paiement est ensuite suivi dans l'application.</p>
+            <div class="mini">
+              Emprunt
+              <div class="mini-flow"><span>en retard</span><i>→</i><span>amende créée</span><i>→</i><span>paiement</span></div>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 6h16M4 12h10M4 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>File d'attente de réservations</h3>
+            <p class="label">Réservations</p>
+            <p>Un livre déjà sorti ? Le lecteur le réserve et prend sa place dans la file d'attente de ce livre.</p>
+            <div class="mini">
+              Livre
+              <div class="mini-flow"><span>déjà emprunté</span><i>→</i><span>réservation</span><i>→</i><span>file d'attente</span></div>
+            </div>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c1.8.7 3 2.4 3.5 5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Quatre comptes, quatre quotas</h3>
+            <p class="label">Rôles</p>
+            <p>L'enseignant a un quota étendu, le public un quota limité, et le bibliothécaire gère tout le reste.</p>
+            <a class="mini-shot" href="../images/bibesta-connexion.webp" target="_blank" aria-label="Agrandir la page de connexion">
+              <img src="../images/bibesta-connexion.webp" width="1440" height="900" loading="lazy" alt="Page de connexion de BIBESTA">
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LIENS -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="row-head">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Pour aller plus loin</p>
+        </div>
+        <div class="links">
+          <div class="link-card">
+            <span class="label">Code source</span>
+            <h3>Le dépôt GitHub</h3>
+            <p>Serveur, interface, fichiers Docker et tests, en accès libre.</p>
+            <a class="more" href="https://github.com/DARKFLASH1/BIBESTA" target="_blank" rel="noopener">Voir le code <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="link-card">
+            <span class="label">Documentation</span>
+            <h3>Le README</h3>
+            <p>Installation, architecture, fonctionnalités et structure du projet.</p>
+            <a class="more" href="https://github.com/DARKFLASH1/BIBESTA#readme" target="_blank" rel="noopener">Lire le README <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="link-card">
+            <span class="label">Captures</span>
+            <h3>Les écrans</h3>
+            <p>Le catalogue et la page de connexion, en taille réelle.</p>
+            <a class="more" href="../images/bibesta-catalogue.webp" target="_blank">Voir le catalogue <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PROJET PRÉCÉDENT / SUIVANT + CONTACT -->
+    <section class="case-section">
+      <div class="wrap">
+        <nav class="pn" aria-label="Autres projets">
+          <a href="file-attente.html">
+            <span class="label">← Projet précédent</span>
+            <strong>Gestion de file d'attente</strong>
+            <span>Tickets, guichets et écran en direct, en équipe de sept</span>
+          </a>
+          <a href="esaf.html">
+            <span class="label">Projet suivant →</span>
+            <strong>ESAF, site d'un magasin</strong>
+            <span>Catalogue, fiches produit et back-office pour un client</span>
+          </a>
+        </nav>
+
+        <div class="cta">
+          <h2>Un stage à proposer ?</h2>
+          <p>Je cherche un stage en développement web, et je prends aussi des missions en freelance. Écrivez-moi, je réponds vite.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="../index.html#contact">Me contacter <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="../index.html#projets">Voir les autres projets</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">Votre Nom</p>
+        <p class="footer-sub">Développeur Java &amp; Angular, à la recherche d'un stage.</p>
+      </div>
+      <p class="footer-copy">© <span id="annee"></span> Votre Nom</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
