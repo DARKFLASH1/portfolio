@@ -167,6 +167,8 @@
 
 /* ---------- 5. Architecture en couches ---------- */
 .layers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.layers-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.layer .more { margin-top: auto; }
 .layer { display: flex; flex-direction: column; gap: 16px; padding: 26px; border-radius: 22px; background: var(--bg); border: 1px solid var(--line); }
 .layer-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .layer-num { font-family: var(--mono); font-size: 1.15rem; font-weight: 600; color: var(--primary-soft); }

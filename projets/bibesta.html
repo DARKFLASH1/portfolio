@@ -247,6 +247,56 @@
       </div>
     </section>
 
+    <!-- 5 bis. DEUX VERSIONS DU MÊME PROJET (BIBKTZ = version bureau) -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker kicker-violet"><span class="bar" aria-hidden="true"></span> Deux versions</p>
+          <h2>Le même projet, construit deux fois</h2>
+          <p>
+            BIBESTA a commencé en application de bureau, sous le nom BIBKTZ. Même cahier des charges,
+            mêmes règles métier et mêmes quatre types de comptes. Je l'ai ensuite refait en application web
+            pour passer à une architecture client-serveur.
+          </p>
+        </div>
+
+        <div class="layers layers-2">
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">V1 · BIBKTZ</span><span class="badge">Bureau · mai 2026</span></div>
+            <h3>JavaFX + JDBC</h3>
+            <p>Une application Java de bureau qui se connecte directement à la base de données.</p>
+            <pre class="code"><span class="cm">// bib.ktz</span>
+<span class="k">controller/</span>  écrans JavaFX (FXML)
+<span class="k">service/</span>     règles métier
+<span class="k">dao/</span>         requêtes SQL (JDBC)
+<span class="k">model/</span>       entités et statuts</pre>
+            <ul class="dots">
+              <li>Interfaces en FXML, stylées en CSS</li>
+              <li>Accès aux données en JDBC, pattern DAO</li>
+              <li>Rapports exportés en Excel (Apache POI) et PDF (iText)</li>
+            </ul>
+            <a class="more" href="https://github.com/DARKFLASH1/BIBKTZ" target="_blank" rel="noopener">Voir le code de BIBKTZ <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="layer">
+            <div class="layer-top"><span class="layer-num">V2 · BIBESTA</span><span class="badge">Web · 2026</span></div>
+            <h3>Spring Boot + Angular</h3>
+            <p>La même application, découpée en une API REST et une interface web.</p>
+            <pre class="code"><span class="cm">// ce qui a changé</span>
+<span class="k">JDBC</span>        → Spring Data JPA
+<span class="k">JavaFX</span>      → Angular
+<span class="k">SHA-256</span>     → Spring Security + JWT
+<span class="k">run.bat</span>     → Docker Compose</pre>
+            <ul class="dots">
+              <li>Accessible depuis n'importe quel navigateur</li>
+              <li>Règles exposées par une API sécurisée</li>
+              <li>Environ 100 tests et un lancement en une commande</li>
+            </ul>
+            <a class="more" href="https://github.com/DARKFLASH1/BIBESTA" target="_blank" rel="noopener">Voir le code de BIBESTA <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 6. FONCTIONNALITÉS CLÉS -->
     <section class="case-section">
       <div class="wrap">
