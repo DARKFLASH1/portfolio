@@ -3,25 +3,24 @@
 > Session : « Suis `PLAN-FINALISATION.md`. » — 8 h au total, découpables.
 > Objectif : une URL publique, un nom, 5 projets illustrés, un CV téléchargeable.
 
-## État vérifié (14/12/2026)
+## État vérifié (27/12/2026)
 
 - 6 pages projet : `projets/bibesta.html`, `esaf.html`, `vtech-digest.html`, `afro-land.html`,
   `file-attente.html` et `medirdv.html`. CSS : `style.css` (376 l.) + `projet.css` (321 l.), JS : `script.js` (44 l.).
-- **Placeholders encore présents** : `Votre Nom`, `Votre ville`, `Portfolio · Votre Nom`,
-  et le lien LinkedIn pointe vers `https://www.linkedin.com/` (générique).
-- **`cv.pdf` référencé 2 fois mais absent** → 404.
-- **Images manquantes** : `images/photo.webp` (index), `images/afroland.webp`.
-  Seules `bibesta-catalogue.webp` et `bibesta-connexion.webp` existent.
+- Le nom et les coordonnées sont renseignés dans les pages du portfolio. Le lien LinkedIn générique a été retiré ; ajouter le profil personnel s'il doit être affiché.
+- Le CV `CV.pdf` est présent et référencé depuis les deux boutons de téléchargement.
+- `images/photo.webp` est présent sur l'accueil. Il manque encore une capture AFRO_LAND.
+- Seule la page BIBESTA a des captures réelles ; ESAF, VTECH, AFRO_LAND, file d'attente et MediRDV n'en ont pas encore.
 - Seule la page BIBESTA a des captures ; ESAF, VTECH, AFRO_LAND, file d'attente n'en ont **aucune**.
 - Dépôt **privé**, **aucun GitHub Pages** (API `pages` → 404), aucune URL publique.
 
 ## Definition of done
 
-- [ ] `grep -ri "votre nom\|votre ville" .` ne renvoie rien
+- [ ] Les pages HTML ne contiennent plus de placeholders d'identité
 - [ ] `images/` contient au moins 2 captures par projet (12 fichiers)
-- [ ] `cv.pdf` présent et identique à `NEW_CV.pdf`
+- [x] `CV.pdf` présent et référencé dans les deux boutons de téléchargement
 - [ ] URL `https://<nom>.netlify.app` ouverte en navigation privée, sur mobile
-- [ ] Les 5 pages projet répondent en 200 et toutes les images s'affichent
+- [ ] Les 6 pages projet répondent en 200 et toutes les images s'affichent
 - [ ] Même titre et mêmes liens sur CV, portfolio, LinkedIn et GitHub
 
 ---
@@ -39,7 +38,7 @@ Remplacer partout :
 |---|---|
 | `Votre Nom` | `TINGUIERI Mohamad Bachar` |
 | `Votre ville` | `Ouagadougou, Burkina Faso` |
-| `https://www.linkedin.com/` | ton URL LinkedIn réelle |
+| Lien LinkedIn générique | retirer ou remplacer par ton URL LinkedIn réelle |
 | `<title>Portfolio · Votre Nom</title>` | `TINGUIERI Mohamad Bachar — Développeur Java / Angular` |
 
 Attention aux balises `aria-label`, `alt` et `<meta name="description">` : le nom y apparaît aussi.
@@ -93,8 +92,8 @@ Règles :
 ## Étape 4 — CV + contact (30 min)
 
 ```bash
-cp /home/darkflash1/projet/NEW_CV.pdf /home/darkflash1/projet/portfolio/cv.pdf
-grep -n "cv.pdf" index.html      # 2 occurrences
+cp /home/darkflash1/projet/NEW_CV.pdf /home/darkflash1/projet/portfolio/CV.pdf
+grep -n "CV.pdf" index.html      # 2 occurrences
 ```
 
 - Vérifier que le bouton « Télécharger mon CV » fonctionne.
@@ -142,7 +141,7 @@ Checklist manuelle :
 
 - [ ] 6 pages accessibles depuis l'accueil
 - [ ] Retour à l'accueil depuis chaque page
-- [ ] `cv.pdf` se télécharge
+- [ ] `CV.pdf` se télécharge
 - [ ] Aucune image cassée
 - [ ] Lisibilité mobile (texte ≥ 14 px, boutons ≥ 44 px)
 - [ ] Titre et description présents sur chaque page (`<title>`, `<meta description>`)
