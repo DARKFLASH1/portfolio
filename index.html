@@ -26,6 +26,7 @@
       </a>
       <nav class="menu" aria-label="Navigation principale">
         <a href="#projets">Projets</a>
+        <a href="#methode">Méthode</a>
         <a href="#apropos">À propos</a>
         <a href="#competences">Compétences</a>
         <a href="#contact">Contact</a>
@@ -81,7 +82,7 @@
             <div class="portrait-placeholder" aria-hidden="true">VN</div>
             <figcaption class="portrait-badge">
               <span><span class="dot" aria-hidden="true"></span> Java · Spring Boot · Angular</span>
-              <span class="accent">5 projets</span>
+              <span class="accent">6 projets</span>
             </figcaption>
           </figure>
         </div>
@@ -97,8 +98,8 @@
             <h2>Projets récents</h2>
           </div>
           <p class="section-lead">
-            Cinq applications construites en 2026 : web, mobile, pour un client,
-            en équipe ou pour moi. Du serveur à l'interface, jusqu'à la mise en ligne.
+            Six projets construits en 2026 : web, mobile, pour un client,
+            en équipe ou pour moi. Du serveur à l'interface, jusqu'à l'automatisation.
           </p>
         </div>
 
@@ -111,6 +112,7 @@
               <span class="media-tag">Capture réelle</span>
             </a>
             <h3>BIBESTA, gestion de bibliothèque</h3>
+            <p class="project-meta">Projet personnel <span aria-hidden="true">·</span> Développement full stack</p>
             <p>
               Livres, exemplaires, emprunts et réservations. Un retard crée une amende
               automatiquement, et un livre déjà sorti place le lecteur en file d'attente.
@@ -126,6 +128,31 @@
             </div>
           </article>
 
+          <!-- MediRDV -->
+          <article class="card project">
+            <div class="media media-art art-esaf" aria-hidden="true">
+              <span class="media-label">Clinique · Médecins · Disponibilités</span>
+              <div class="art-grid">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <span class="media-meta"><span class="dot"></span> API sécurisée · CI automatisée</span>
+            </div>
+            <h3>MediRDV, rendez-vous médicaux</h3>
+            <p class="project-meta">Projet personnel <span aria-hidden="true">·</span> Développement par sprints</p>
+            <p>
+              Application de clinique avec des espaces patient, médecin, secrétaire et administrateur.
+              Authentification JWT, règles métier côté serveur et gestion des disponibilités ;
+              le projet avance par sprints validés par une intégration continue.
+            </p>
+            <ul class="chips">
+              <li>Java 21</li><li>Spring Boot 4</li><li>Angular</li><li>PostgreSQL</li><li>Docker</li>
+            </ul>
+            <div class="card-foot">
+              <a class="more" href="projets/medirdv.html">Voir le projet <span aria-hidden="true">→</span></a>
+              <span class="year">2026 · en cours</span>
+            </div>
+          </article>
+
           <!-- ESAF -->
           <article class="card project">
             <div class="media media-art art-esaf" aria-hidden="true">
@@ -136,6 +163,7 @@
               <span class="media-meta"><span class="dot"></span> Rendu serveur pour le référencement</span>
             </div>
             <h3>ESAF, site d'un magasin</h3>
+            <p class="project-meta">Projet client <span aria-hidden="true">·</span> Développeur unique</p>
             <p>
               Catalogue, fiches produit et promotions ; le client contacte le magasin par
               formulaire ou WhatsApp. Un back-office permet à l'équipe de tout gérer.
@@ -161,6 +189,7 @@
               <span class="media-meta"><span class="dot"></span> 20 articles résumés chaque jour</span>
             </div>
             <h3>VTECH Digest, application Android</h3>
+            <p class="project-meta">Projet personnel <span aria-hidden="true">·</span> Serveur, app et automatisation</p>
             <p>
               Ma veille quotidienne : une vingtaine d'articles tech, Burkina Faso et monde
               résumés en français, plus une note Java ou DevOps à retenir. Le serveur Java
@@ -187,6 +216,7 @@
               <span class="media-meta"><span class="dot"></span> Géolocalisation sur Android</span>
             </div>
             <h3>AFRO_LAND, application mobile</h3>
+            <p class="project-meta">Projet personnel <span aria-hidden="true">·</span> Développement mobile</p>
             <p>
               Pour découvrir l'Afrique : une carte interactive où chaque pays est coloré
               selon sa région, une fiche pour chacun des 54 pays, une recherche qui
@@ -212,6 +242,7 @@
               <span class="media-meta"><span class="dot"></span> Mise à jour toutes les 3 secondes</span>
             </div>
             <h3>Gestion de file d'attente</h3>
+            <p class="project-meta">Projet tutoré <span aria-hidden="true">·</span> Chef de projet et développeur</p>
             <p>
               Pour une banque, un hôpital ou une mairie : le client prend un ticket selon
               le service, l'agent appelle le suivant, et un écran affiche en direct le
@@ -226,6 +257,46 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- MÉTHODE DE TRAVAIL -->
+    <section id="methode" class="section method-section">
+      <div class="wrap">
+        <div class="section-head section-head-left">
+          <div>
+            <p class="kicker"><span class="bar" aria-hidden="true"></span> Processus d'ingénierie</p>
+            <h2>Ma méthode de travail</h2>
+            <p class="section-lead">Une démarche simple, du besoin réel jusqu'à une livraison vérifiée.</p>
+          </div>
+        </div>
+        <ol class="method-steps">
+          <li class="method-step">
+            <span class="method-number" aria-hidden="true">01</span>
+            <h3>Comprendre le besoin</h3>
+            <p>Clarifier les utilisateurs, les cas d'usage et les contraintes avant de choisir une solution.</p>
+          </li>
+          <li class="method-step">
+            <span class="method-number" aria-hidden="true">02</span>
+            <h3>Concevoir</h3>
+            <p>Définir les données, les responsabilités de l'API et les écrans nécessaires.</p>
+          </li>
+          <li class="method-step">
+            <span class="method-number" aria-hidden="true">03</span>
+            <h3>Développer</h3>
+            <p>Construire par étapes, garder le code lisible et versionner le travail avec Git.</p>
+          </li>
+          <li class="method-step">
+            <span class="method-number" aria-hidden="true">04</span>
+            <h3>Vérifier</h3>
+            <p>Tester les règles métier, les accès et les cas d'erreur avant la livraison.</p>
+          </li>
+          <li class="method-step">
+            <span class="method-number" aria-hidden="true">05</span>
+            <h3>Livrer et améliorer</h3>
+            <p>Documenter le lancement, déployer proprement et corriger selon les retours.</p>
+          </li>
+        </ol>
       </div>
     </section>
 

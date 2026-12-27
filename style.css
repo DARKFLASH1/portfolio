@@ -221,6 +221,14 @@ a.icon-btn:hover { color: var(--primary-soft); background: #2a3344; }
 .project h3 { margin-top: 24px; font-size: 1.3rem; font-weight: 700; transition: color 0.25s ease; }
 .project:hover h3 { color: var(--primary-soft); }
 .project > p { margin-top: 10px; color: var(--muted); font-size: 0.95rem; line-height: 1.65; }
+.project .project-meta {
+  margin-top: 8px;
+  color: var(--primary-soft);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+.project .project-meta span { color: var(--faint); padding-inline: 3px; }
 
 .media { position: relative; display: block; height: 240px; border-radius: 16px; overflow: hidden; }
 .media-shot { border: 1px solid var(--line); }
@@ -319,6 +327,40 @@ a.more:hover { gap: 13px; }
 .contact-list a { color: var(--text); text-decoration: none; }
 .contact-list a:hover { color: var(--primary-soft); }
 
+/* ---------- Méthode de travail ---------- */
+.method-section { background: var(--bg); }
+.method-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  counter-reset: method;
+}
+.method-step {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s var(--ease);
+}
+.method-step:hover { border-color: rgba(99, 102, 241, 0.35); background: var(--surface-2); transform: translateY(-2px); }
+.method-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 9px;
+  color: var(--primary-soft);
+  background: var(--surface-2);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+}
+.method-step h3 { font-size: 1rem; font-weight: 700; }
+.method-step p { margin-top: 10px; color: var(--muted); font-size: 0.88rem; line-height: 1.6; }
+
 /* ---------- Pied de page ---------- */
 .footer { padding: 48px 0; background: var(--bg-deep); border-top: 1px solid var(--line); }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
@@ -351,6 +393,8 @@ a.more:hover { gap: 13px; }
   .projects { grid-template-columns: 1fr 1fr; }
   .projects .project, .projects .project:nth-child(-n+2) { grid-column: auto; }
   .projects .project:last-child { grid-column: 1 / -1; }
+  .method-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .method-step:last-child { grid-column: 1 / -1; }
   .menu { display: none; }
 }
 @media (max-width: 720px) {
@@ -359,6 +403,8 @@ a.more:hover { gap: 13px; }
   .section { padding: 76px 0; }
   .projects { grid-template-columns: 1fr; gap: 20px; }
   .projects .project:last-child { grid-column: auto; }
+  .method-steps { grid-template-columns: 1fr; }
+  .method-step:last-child { grid-column: auto; }
   .project { padding: 18px; }
   .media { height: 200px; }
   .skills, .contact-card, .contact-list { padding: 24px; }

@@ -5,7 +5,7 @@ document.getElementById('annee').textContent = new Date().getFullYear();
 // (accueil et pages projet)
 const blocs = document.querySelectorAll(
   '.section-head, .project, .about-text > *, .skills, .contact-card, .contact-list, ' +
-  '.figure, .split-text, .panel, .terminal, .block-head, .layer, .pipeline, .feature, .link-card, .pn, .cta'
+  '.figure, .split-text, .panel, .terminal, .block-head, .layer, .pipeline, .feature, .method-step, .link-card, .pn, .cta'
 );
 if ('IntersectionObserver' in window) {
   const observateur = new IntersectionObserver((entrees) => {
@@ -21,7 +21,7 @@ if ('IntersectionObserver' in window) {
     carte.style.setProperty('--delay', `${(i % 2) * 0.1}s`);
   });
   // Cartes en rangée : chacune apparaît un peu après sa voisine
-  document.querySelectorAll('.figures, .layers, .features, .links').forEach((rangee) => {
+  document.querySelectorAll('.figures, .layers, .features, .links, .method-steps').forEach((rangee) => {
     [...rangee.children].forEach((carte, i) => carte.style.setProperty('--delay', `${i * 0.08}s`));
   });
   blocs.forEach((bloc) => {

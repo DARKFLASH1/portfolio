@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MediRDV, rendez-vous médicaux · Votre Nom</title>
+  <meta name="description" content="MediRDV, application de clinique avec authentification par rôles, gestion des médecins et disponibilités. Java, Spring Boot, Angular et PostgreSQL.">
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../projet.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="top-left">
+        <a class="brand" href="../index.html"><span class="monogram" aria-hidden="true">VN</span><span>Votre Nom</span></a>
+        <span class="top-sep" aria-hidden="true"></span>
+        <a class="top-back" href="../index.html#projets">← Retour aux projets</a>
+      </div>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="../index.html#projets" aria-current="page">Projets</a>
+        <a href="../index.html#methode">Méthode</a>
+        <a href="../index.html#apropos">À propos</a>
+        <a href="../index.html#competences">Compétences</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary btn-small" href="../index.html#contact">Discutons</a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="case-head">
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="crumbs">
+          <a class="back" href="../index.html#projets">← Retour aux projets</a>
+          <div class="badges"><span class="badge">Projet en cours</span><span class="badge">Application web</span></div>
+        </div>
+        <p class="case-kicker"><span class="num">06 / Application de santé</span><span class="when">2026</span></p>
+        <h1 class="case-title">MediRDV, <span class="accent">rendez-vous médicaux</span></h1>
+        <p class="case-lead">
+          Une application web pour organiser les rendez-vous d'une clinique. Elle distingue les
+          espaces patient, médecin, secrétaire et administrateur, avec des règles métier contrôlées par l'API.
+        </p>
+        <dl class="meta-strip">
+          <div><dt class="label">Rôle</dt><dd><strong>Développeur full stack</strong><br><small class="c-primary">API et interface</small></dd></div>
+          <div><dt class="label">Cadre</dt><dd><strong>Projet personnel</strong><br><small>Livraison par sprints</small></dd></div>
+          <div><dt class="label">État</dt><dd><strong>S3 en cours</strong><br><small class="c-cyan">Fonctions livrées progressivement</small></dd></div>
+          <div><dt class="label">Plateforme</dt><dd><strong>Web</strong><br><small>Angular · API REST</small></dd></div>
+          <div><dt class="label">Stack</dt><dd><strong>Java 21 · Spring Boot 4</strong><br><small class="c-violet">Angular · PostgreSQL</small></dd></div>
+        </dl>
+        <figure class="case-visual">
+          <div class="visual-frame media-art art-esaf" role="img" aria-label="Illustration d'une application de gestion de rendez-vous en clinique">
+            <span class="media-label">Clinique · Médecins · Disponibilités</span>
+            <div class="art-grid" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <span class="media-meta"><span class="dot" aria-hidden="true"></span> API sécurisée · CI automatisée</span>
+          </div>
+          <figcaption class="visual-caption"><span>Illustration du périmètre fonctionnel de MediRDV.</span><span>Projet en développement</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="wrap split">
+        <div class="split-text">
+          <p class="kicker kicker-violet"><span class="bar" aria-hidden="true"></span> Le besoin</p>
+          <h2>Coordonner les comptes et les disponibilités d'une clinique.</h2>
+          <p>Patients, médecins, secrétaires et administrateurs ont des responsabilités différentes. MediRDV structure ces accès et pose les bases de la réservation autour du catalogue de spécialités et des créneaux des médecins.</p>
+          <p>Le projet est développé par étapes. L'authentification et les rôles sont en place ; la gestion des médecins et des disponibilités avance dans le sprint suivant. La réservation des créneaux est prévue pour une étape ultérieure.</p>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><span class="label">Fonctions réalisées</span><span class="label">État actuel</span></div>
+          <div class="goals">
+            <div class="goal"><b>Comptes et rôles</b><p>Connexion JWT, inscription patient et contrôle des rôles côté serveur.</p></div>
+            <div class="goal"><b>Protection du compte</b><p>Un compte secrétaire créé par l'administration doit changer son mot de passe temporaire.</p></div>
+            <div class="goal"><b>Spécialités</b><p>Catalogue administrable avec noms uniques et suppression contrôlée.</p></div>
+            <div class="goal"><b>Disponibilités</b><p>Plages hebdomadaires validées, sans chevauchement ni annulation de rendez-vous existant.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section section-tint">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Architecture et méthode</p>
+          <h2>Une base testée, puis enrichie sprint après sprint.</h2>
+          <p>PostgreSQL tourne avec Docker Compose en développement. Flyway versionne le schéma et GitHub Actions compile et lance les vérifications du backend et du frontend.</p>
+        </div>
+        <div class="layers layers-2">
+          <article class="layer">
+            <div class="layer-top"><span class="layer-num">01</span><span class="badge">Serveur</span></div>
+            <h3>Spring Boot</h3>
+            <p>API REST organisée en couches controller, service et repository.</p>
+            <ul class="dots"><li>Authentification JWT stateless</li><li>Validation des règles métier</li><li>Tests JUnit, Mockito et Testcontainers</li></ul>
+          </article>
+          <article class="layer">
+            <div class="layer-top"><span class="layer-num">02</span><span class="badge">Interface</span></div>
+            <h3>Angular</h3>
+            <p>Application à composants standalone avec une interface adaptée aux rôles.</p>
+            <ul class="dots"><li>Services HTTP vers l'API</li><li>Tests unitaires Vitest</li><li>Pull requests intégrées avec CI verte</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap"><a class="more" href="../index.html#projets">← Tous les projets</a></div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>
