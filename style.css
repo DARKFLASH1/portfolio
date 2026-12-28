@@ -311,6 +311,43 @@ a.more:hover { gap: 13px; }
 .sq-white { background: var(--text-2); }
 
 /* ---------- Contact ---------- */
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: start;
+  gap: clamp(28px, 5vw, 64px);
+}
+.contact-intro h2 { font-size: clamp(2rem, 4vw, 2.6rem); font-weight: 700; }
+.contact-lead { max-width: 38em; margin-top: 18px; color: var(--muted); font-size: 1.02rem; line-height: 1.7; }
+.contact-availability {
+  display: flex; align-items: center; gap: 12px; margin-top: 26px; padding: 16px 18px;
+  border: 1px solid var(--line); border-radius: 14px; background: var(--surface);
+  color: var(--text-2); font-family: var(--mono); font-size: 0.76rem; line-height: 1.6;
+}
+.availability-dot { width: 10px; height: 10px; flex: none; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 5px rgba(34, 197, 94, 0.12); }
+.contact-details { display: grid; gap: 18px; margin-top: 30px; font-style: normal; }
+.contact-details > a, .contact-location { display: flex; align-items: center; gap: 14px; min-width: 0; color: var(--text-2); text-decoration: none; overflow-wrap: anywhere; transition: color 0.2s ease; }
+.contact-details > a:hover { color: var(--text); }
+.contact-symbol {
+  display: grid; width: 38px; height: 38px; flex: none; place-items: center;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+  color: var(--primary-soft); font-family: var(--mono); font-size: 0.78rem; font-weight: 600;
+}
+.contact-symbol svg { display: block; width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.contact-form {
+  display: grid; gap: 20px; padding: clamp(22px, 4vw, 36px); border: 1px solid var(--line);
+  border-radius: 18px; background: var(--surface); box-shadow: 0 20px 48px -36px rgba(0, 0, 0, 0.75);
+}
+.form-field { display: grid; gap: 8px; color: var(--text); font-size: 0.9rem; font-weight: 600; }
+.form-field input, .form-field textarea {
+  width: 100%; border: 1px solid var(--line-strong); border-radius: 9px; padding: 12px 14px;
+  background: var(--bg); color: var(--text); font: 400 0.92rem/1.5 var(--sans); transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.form-field textarea { min-height: 132px; resize: vertical; }
+.form-field input::placeholder, .form-field textarea::placeholder { color: var(--faint); }
+.form-field input:focus, .form-field textarea:focus { outline: none; border-color: var(--primary-soft); box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.16); }
+.contact-form-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+.contact-status { flex: 1 1 200px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
 .contact-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 28px; }
 .contact-card { padding: 40px; }
 .mail {
@@ -388,6 +425,7 @@ a.more:hover { gap: 13px; }
 /* ---------- Tablette et mobile ---------- */
 @media (max-width: 1000px) {
   .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .contact-layout { grid-template-columns: 1fr; gap: 36px; }
   .hero-grid { gap: 48px; }
   .portrait-wrap { justify-content: center; }
   .projects { grid-template-columns: 1fr 1fr; }

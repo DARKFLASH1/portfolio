@@ -1,6 +1,22 @@
 // Année du pied de page
 document.getElementById('annee').textContent = new Date().getFullYear();
 
+// Le formulaire prépare un e-mail dans l'application de messagerie du visiteur.
+const formulaireContact = document.getElementById('contact-form');
+if (formulaireContact) {
+  formulaireContact.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const donnees = new FormData(formulaireContact);
+    const nom = String(donnees.get('name') || '').trim();
+    const email = String(donnees.get('email') || '').trim();
+    const message = String(donnees.get('message') || '').trim();
+    const sujet = encodeURIComponent(`Contact portfolio — ${nom}`);
+    const corps = encodeURIComponent(`Nom : ${nom}\nE-mail : ${email}\n\n${message}`);
+    document.getElementById('contact-status').textContent = 'Votre application e-mail va s’ouvrir avec le message préparé.';
+    window.location.href = `mailto:mohamadtinguieri@gmail.com?subject=${sujet}&body=${corps}`;
+  });
+}
+
 // Apparition des blocs au défilement, en léger décalage dans une même rangée
 // (accueil et pages projet)
 const blocs = document.querySelectorAll(
