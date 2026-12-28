@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AFRO_LAND, application mobile · TINGUIERI Mohamad Bachar</title>
-  <meta name="description" content="AFRO_LAND : application mobile pour découvrir l'Afrique. Carte interactive, fiches des 54 pays, recherche et quiz. Ionic, Angular 20, Capacitor et Leaflet.">
+  <title>AFRO_LAND, application Android et démo web · TINGUIERI Mohamad Bachar</title>
+  <meta name="description" content="AFRO_LAND : application Android et démo web pour découvrir l'Afrique. Carte interactive, fiches des 54 pays, recherche et quiz. Ionic, Angular 20, Capacitor et Leaflet.">
   <meta name="theme-color" content="#0b0f17">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,44 +52,42 @@
           </a>
           <div class="badges">
             <span class="badge badge-live"><span class="ping" aria-hidden="true"></span> Code public</span>
-            <span class="badge">Application mobile</span>
+            <span class="badge">Android · démo web</span>
           </div>
         </div>
 
-        <p class="case-kicker"><span class="num">04 / Application mobile</span><span class="when">2026</span></p>
+        <p class="case-kicker"><span class="num">04 / Application mobile · web</span><span class="when">2026</span></p>
         <h1 class="case-title">AFRO_LAND, <span class="accent">découvrir l'Afrique</span></h1>
         <p class="case-lead">
           Une application pour découvrir le continent : une carte interactive où chaque pays est
           coloré selon sa région, une fiche pour chacun des 54 pays, une recherche qui tolère les
           accents oubliés, et un quiz de 10 questions tirées au hasard.
         </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://afroland.netlify.app" target="_blank" rel="noopener">Essayer la démo web <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="https://github.com/DARKFLASH1/AFRO_LAND" target="_blank" rel="noopener">Voir le code source</a>
+        </div>
 
         <!-- TODO : vérifie « Rôle » et « Cadre » (projet personnel ? de formation ?) -->
         <dl class="meta-strip">
           <div><dt class="label">Rôle</dt><dd><strong>Développeur mobile</strong><br><small class="c-primary">Interface et données</small></dd></div>
           <div><dt class="label">Cadre</dt><dd><strong>Projet personnel</strong><br><small>Seul développeur</small></dd></div>
           <div><dt class="label">Année</dt><dd><strong>2026</strong><br><small class="c-cyan">Code public sur GitHub</small></dd></div>
-          <div><dt class="label">Plateforme</dt><dd><strong>Android</strong><br><small>Via Capacitor</small></dd></div>
+          <div><dt class="label">Plateforme</dt><dd><strong>Android + Web</strong><br><small>Capacitor + Netlify</small></dd></div>
           <div><dt class="label">Stack</dt><dd><strong>Ionic · Angular 20</strong><br><small class="c-violet">Capacitor · Leaflet</small></dd></div>
         </dl>
 
-        <!-- 2. VISUEL PRINCIPAL
-             TODO : remplace ce bloc par une capture de la carte
-             (voir l'en-tête de projets/bibesta.html pour l'exemple) -->
+        <!-- 2. VISUEL PRINCIPAL -->
         <figure class="case-visual">
-          <div class="visual-frame media-art art-afro" role="img" aria-label="Illustration : carte avec des points pour les pays et la position de l'utilisateur">
-            <span class="media-label">Carte · Quiz · 54 pays</span>
-            <div class="art-map" aria-hidden="true">
-              <span style="--x:30%;--y:18%"></span><span style="--x:52%;--y:26%"></span><span style="--x:22%;--y:52%"></span>
-              <span style="--x:45%;--y:62%"></span><span style="--x:66%;--y:44%"></span><span style="--x:58%;--y:82%"></span>
-              <span style="--x:74%;--y:22%"></span><span style="--x:84%;--y:60%"></span><span style="--x:12%;--y:30%"></span>
-              <span class="me" style="--x:38%;--y:40%"></span>
-            </div>
-            <span class="media-meta"><span class="dot" aria-hidden="true"></span> Géolocalisation sur Android</span>
-          </div>
+          <a class="visual-frame" href="../images/afro-land-carte.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture de la carte interactive AFRO_LAND">
+            <span class="hud hud-left"><span class="dot" aria-hidden="true"></span> Démo en ligne</span>
+            <span class="hud hud-right">Leaflet · OpenStreetMap</span>
+            <img src="../images/afro-land-carte.webp" width="1440" height="1000"
+                 alt="Carte interactive de l'Afrique, avec les pays colorés selon leur région et une légende">
+          </a>
           <figcaption class="visual-caption">
-            <span>Illustration de la carte : chaque point est un pays, le point bleu votre position.</span>
-            <span>Leaflet · GeoJSON</span>
+            <span>La carte interactive ouvre la fiche du pays sélectionné.</span>
+            <span>Cliquer pour agrandir</span>
           </figcaption>
         </figure>
       </div>
@@ -176,7 +174,7 @@
             <p><span class="p">afr-*/</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;une page par région</p>
             <p><span class="p">pays/</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fiche d'un pays</p>
             <p><span class="p">quiz/</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10 questions au hasard</p>
-            <p class="ok-line">&gt; favoris/ et profil/ complètent l'application.</p>
+            <p class="ok-line">&gt; recherche, favoris et quiz disponibles.</p>
           </div>
         </div>
       </div>
@@ -187,7 +185,7 @@
       <div class="wrap">
         <div class="block-head">
           <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Architecture</p>
-          <h2>Une application web empaquetée pour Android</h2>
+          <h2>Une application Ionic pour Android et le Web</h2>
           <p>Le même code Angular tourne dans le navigateur et sur le téléphone ; Capacitor fait le lien avec Android.</p>
         </div>
 
@@ -200,7 +198,7 @@
 <span class="k">accueil</span>   <span class="k">afrique</span>
 <span class="k">carte</span>     <span class="k">pays</span>
 <span class="k">quiz</span>      <span class="k">favoris</span>
-<span class="k">profil</span></pre>
+<span class="k">favoris</span></pre>
             <ul class="dots">
               <li>Une page Angular par écran</li>
               <li>Recherche insensible aux accents</li>
@@ -298,13 +296,43 @@
       </div>
     </section>
 
-    <!-- 7. LIENS -->
+    <!-- 7. APERÇUS DE L'APPLICATION -->
+    <section class="case-section section-tint">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Aperçus</p>
+          <h2>Quelques écrans de la démo</h2>
+        </div>
+        <div class="rh-gallery">
+          <figure class="rh-gallery-item">
+            <a href="../images/afro-land-accueil.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture de l'accueil AFRO_LAND">
+              <img src="../images/afro-land-accueil.webp" width="1440" height="1000" loading="lazy" alt="Accueil AFRO_LAND avec les accès aux régions, à la carte interactive et au quiz">
+            </a>
+            <figcaption>Accueil · navigation vers la carte et le quiz</figcaption>
+          </figure>
+          <figure class="rh-gallery-item">
+            <a href="../images/afro-land-burkina.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture de la fiche du Burkina Faso">
+              <img src="../images/afro-land-burkina.webp" width="1440" height="1000" loading="lazy" alt="Fiche du Burkina Faso avec son drapeau, sa région et les informations générales">
+            </a>
+            <figcaption>Fiche pays · exemple du Burkina Faso</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. LIENS -->
     <section class="case-section">
       <div class="wrap">
         <div class="row-head">
           <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Pour aller plus loin</p>
         </div>
         <div class="links">
+          <div class="link-card">
+            <span class="label">Démo publique</span>
+            <h3>Essayer AFRO_LAND</h3>
+            <p>Ouvrir la carte, parcourir les fiches pays et tester le quiz dans le navigateur.</p>
+            <a class="more" href="https://afroland.netlify.app" target="_blank" rel="noopener">Ouvrir la démo <span aria-hidden="true">→</span></a>
+          </div>
           <div class="link-card">
             <span class="label">Code source</span>
             <h3>Le dépôt GitHub</h3>
@@ -327,7 +355,7 @@
       </div>
     </section>
 
-    <!-- 8. PROJET PRÉCÉDENT / SUIVANT + CONTACT -->
+    <!-- 9. PROJET PRÉCÉDENT / SUIVANT + CONTACT -->
     <section class="case-section">
       <div class="wrap">
         <nav class="pn" aria-label="Autres projets">
