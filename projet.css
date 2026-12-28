@@ -331,6 +331,14 @@
   transition-delay: 0s;
 }
 
+/* ---------- Captures mobiles AFRO_LAND ---------- */
+.afro-mobile-head { margin-top: 72px; }
+.afro-mobile-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; margin-top: 28px; }
+.afro-mobile-shot { display: grid; justify-items: center; gap: 12px; }
+.afro-mobile-shot a { display: block; width: min(100%, 300px); padding: 8px; overflow: hidden; border: 1px solid var(--line-strong); border-radius: 38px; background: #080c13; box-shadow: 0 20px 44px -22px rgba(0, 0, 0, 0.8); }
+.afro-mobile-shot img { width: 100%; aspect-ratio: 390 / 844; object-fit: cover; border-radius: 28px; }
+.afro-mobile-shot figcaption { color: var(--muted); text-align: center; font: 0.72rem/1.5 var(--mono); }
+
 /* ---------- Tablette et mobile ---------- */
 @media (max-width: 1000px) {
   .meta-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -353,7 +361,7 @@
   .figures { gap: 12px; }
   .figure { padding: 18px; }
   .goals, .steps { grid-template-columns: 1fr; }
-  .rh-feature-cards, .rh-gallery { grid-template-columns: 1fr; }
+  .rh-feature-cards, .rh-gallery, .afro-mobile-gallery { grid-template-columns: 1fr; }
   .step::after { display: none; }
   .panel, .pipeline, .layer, .feature { padding: 20px; }
   .case-section { padding: 56px 0; }
