@@ -59,9 +59,10 @@
         <p class="case-kicker"><span class="num">03 / Automatisation + mobile</span><span class="when">2026</span></p>
         <h1 class="case-title">VTECH Digest, <span class="accent">application Android</span></h1>
         <p class="case-lead">
-          Ma veille quotidienne : chaque matin, une vingtaine d'articles tech, Burkina Faso et
-          monde résumés en français, plus une note Java ou DevOps à retenir. Le serveur Java
-          tourne seul sur GitHub Actions ; l'application Flutter fonctionne hors ligne.
+          Ma veille quotidienne : chaque matin, 15 articles en français — 10 sur le développement
+          et la tech, 3 sur le Burkina Faso, 2 sur l'actualité internationale — plus une note Java
+          ou DevOps à retenir. Le backend Java tourne sur GitHub Actions ; l'application Flutter
+          garde les éditions ouvertes pour les lire hors ligne.
         </p>
 
         <dl class="meta-strip">
@@ -72,20 +73,17 @@
           <div><dt class="label">Stack</dt><dd><strong>Java 21 · Flutter</strong><br><small class="c-violet">GitHub Actions · SQLite</small></dd></div>
         </dl>
 
-        <!-- 2. VISUEL PRINCIPAL
-             TODO : remplace ce bloc par une capture de l'application
-             (voir l'en-tête de projets/bibesta.html pour l'exemple) -->
+        <!-- 2. VISUEL PRINCIPAL : capture réelle de l'onglet « Édition » -->
         <figure class="case-visual">
-          <div class="visual-frame media-art art-vtech" role="img" aria-label="Illustration : liste d'articles du digest du matin">
-            <span class="media-label">Digest du matin</span>
-            <div class="art-lines" aria-hidden="true">
-              <span style="--w:92%"></span><span style="--w:70%"></span><span style="--w:84%"></span><span style="--w:56%"></span><span style="--w:76%"></span>
-            </div>
-            <span class="media-meta"><span class="dot" aria-hidden="true"></span> 20 articles résumés chaque jour</span>
-          </div>
+          <a class="visual-frame frame-phone" href="../images/vtech-digest-edition.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture de l'onglet Édition de VTECH Digest">
+            <span class="hud hud-left"><span class="dot" aria-hidden="true"></span> Capture réelle</span>
+            <span class="hud hud-right">Flutter · Android</span>
+            <img src="../images/vtech-digest-edition.webp" width="920" height="2000"
+                 alt="Onglet Édition de VTECH Digest : édition du matin du 28 décembre, filtres Tech, Burkina & Afrique et International, compteur 0/15 lus">
+          </a>
           <figcaption class="visual-caption">
-            <span>Illustration de l'onglet « Édition » : les articles du jour.</span>
-            <span>Flutter · Android</span>
+            <span>L'onglet « Édition » : les 15 articles du jour, filtrables par rubrique.</span>
+            <span>Cliquer pour agrandir</span>
           </figcaption>
         </figure>
       </div>
@@ -101,9 +99,9 @@
         <div class="figures">
           <div class="figure">
             <span class="label">Articles</span>
-            <span class="big c-cyan">20</span>
+            <span class="big c-cyan">15</span>
             <strong>articles résumés par jour</strong>
-            <p>8 tech, 7 Burkina Faso, 5 monde, résumés en français par IA.</p>
+            <p>10 tech, 3 Burkina Faso, 2 international. Les résumés sont en français.</p>
           </div>
           <div class="figure">
             <span class="label">Apprentissage</span>
@@ -135,8 +133,8 @@
           <h2>Une veille déjà triée et résumée, prête au réveil.</h2>
           <p>
             Je voulais suivre la tech, l'actualité du Burkina Faso et celle du monde sans passer
-            ma matinée sur vingt sites. Chaque nuit, un programme Java lit les flux RSS, choisit
-            les articles, les résume et publie l'édition du jour.
+            ma matinée à parcourir les flux. Chaque jour, un programme Java sélectionne 15 articles,
+            les résume en français et publie l'édition.
           </p>
           <p>
             L'application télécharge cette édition, la garde pour la lecture hors ligne et
@@ -193,7 +191,7 @@
             <p>Lancé chaque nuit par GitHub Actions.</p>
             <pre class="code"><span class="cm">// backend/</span>
 <span class="k">lire</span>        flux RSS
-<span class="k">choisir</span>     8 + 7 + 5 articles
+<span class="k">choisir</span>     10 + 3 + 2 articles
 <span class="k">résumer</span>     en français, par IA
 <span class="k">publier</span>     latest.json</pre>
             <ul class="dots">
@@ -204,16 +202,16 @@
           </div>
           <div class="layer">
             <div class="layer-top"><span class="layer-num">Étape 02</span><span class="badge">Publication</span></div>
-            <h3>Branche « state »</h3>
-            <p>Les fichiers publiés, réécrits à chaque passage.</p>
-            <pre class="code"><span class="cm">// branche state</span>
+            <h3>Publication maîtrisée</h3>
+            <p>L'état complet reste privé ; seuls les fichiers de lecture sont exposés.</p>
+            <pre class="code"><span class="cm">// sortie publique</span>
 <span class="k">latest.json</span>   édition du jour
 <span class="k">_meta.json</span>    index des archives
-<span class="k">SQLite</span>        historique</pre>
+<span class="k">digest-*.json</span> archives</pre>
             <ul class="dots">
-              <li>Jamais mélangée au code de <code>main</code></li>
-              <li>Format décrit dans un contrat écrit</li>
-              <li>Surveillance par healthchecks.io</li>
+              <li>Base SQLite conservée dans le dépôt privé</li>
+              <li>Seuls les JSON sont copiés vers VTECH-public</li>
+              <li>Format décrit dans un contrat partagé</li>
             </ul>
           </div>
           <div class="layer">
@@ -241,7 +239,7 @@
           <div class="steps">
             <div class="step"><span class="label">01 Source</span><strong>Flux RSS</strong><p>Sites tech, Burkina Faso et monde.</p></div>
             <div class="step"><span class="label">02 Traitement</span><strong>Java + IA</strong><p>Sélection et résumé dans GitHub Actions.</p></div>
-            <div class="step"><span class="label">03 Publication</span><strong>latest.json</strong><p>Écrit sur la branche « state ».</p></div>
+            <div class="step"><span class="label">03 Publication</span><strong>JSON publics</strong><p>Copiés sans la base SQLite.</p></div>
             <div class="step"><span class="label">04 Lecture</span><strong>App Flutter</strong><p>Téléchargé, gardé hors ligne, notifié.</p></div>
           </div>
         </div>
@@ -264,9 +262,9 @@
             <p class="label">Onglet Édition</p>
             <p>L'article à la une, puis le reste du digest, avec des filtres par thème, les articles déjà lus et une carte « Bravo » quand tout est lu.</p>
             <div class="mini">
-              <div class="mini-row"><span>Composition</span><b>20 articles</b></div>
-              <div class="meter" aria-hidden="true"><span style="--w:40%"></span><span style="--w:35%"></span><span style="--w:25%"></span></div>
-              <div class="meter-legend"><span>Tech 8</span><span>Burkina 7</span><span>Monde 5</span></div>
+              <div class="mini-row"><span>Composition</span><b>15 articles</b></div>
+              <div class="meter" aria-hidden="true"><span style="--w:67%"></span><span style="--w:20%"></span><span style="--w:13%"></span></div>
+              <div class="meter-legend"><span>Tech 10</span><span>Burkina 3</span><span>Monde 2</span></div>
             </div>
           </article>
           <article class="feature">
@@ -306,10 +304,9 @@
         <div class="links">
           <div class="link-card">
             <span class="label">Code source</span>
-            <h3>Dépôt privé</h3>
-            <!-- TODO : si tu rends le dépôt public, remplace la ligne « Dépôt privé » par un lien « Voir le code » -->
-            <p>Le dépôt est privé pour l'instant. Je peux montrer l'application sur mon téléphone en entretien.</p>
-            <span class="more more-muted">Dépôt privé</span>
+            <h3>Code source privé</h3>
+            <p>Le code et la base restent privés. Un dépôt séparé est prêt à publier uniquement les JSON de la variante partageable : il reste à ajouter le jeton de publication pour l'activer.</p>
+            <span class="more more-muted">APK partageable en préparation</span>
           </div>
           <div class="link-card">
             <span class="label">Documentation</span>

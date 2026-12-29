@@ -73,7 +73,6 @@
           Premier chargement possiblement lent (service gratuit) ; base de démonstration réinitialisée à chaque redéploiement.
         </p>
 
-        <!-- TODO : vérifie « Rôle » et « Cadre » (projet personnel ? de formation ?) -->
         <dl class="meta-strip">
           <div><dt class="label">Rôle</dt><dd><strong>Développeur full stack</strong><br><small class="c-primary">Du serveur à l'interface</small></dd></div>
           <div><dt class="label">Cadre</dt><dd><strong>Projet personnel</strong><br><small>Seul développeur</small></dd></div>
@@ -84,7 +83,7 @@
 
         <!-- 2. VISUEL PRINCIPAL -->
         <figure class="case-visual">
-          <a class="visual-frame" href="../images/bibesta-catalogue.webp" target="_blank" aria-label="Agrandir la capture du catalogue">
+          <a class="visual-frame frame-full" href="../images/bibesta-catalogue.webp" target="_blank" aria-label="Agrandir la capture du catalogue">
             <span class="hud hud-left"><span class="dot" aria-hidden="true"></span> Capture réelle</span>
             <span class="hud hud-right">Angular · Spring Boot</span>
             <img src="../images/bibesta-catalogue.webp" width="1440" height="900"
@@ -126,9 +125,9 @@
           </div>
           <div class="figure">
             <span class="label">Données</span>
-            <span class="big c-violet">9</span>
+            <span class="big c-violet">11</span>
             <strong>entités gérées</strong>
-            <p>Livres, exemplaires, emprunts, réservations, amendes, paiements, abonnements, notifications, utilisateurs.</p>
+            <p>Livres, exemplaires, emprunts, réservations, amendes, paiements, abonnements, notifications, utilisateurs, plus l'historique et les tentatives de connexion.</p>
           </div>
         </div>
       </div>
@@ -191,7 +190,8 @@
         <div class="block-head">
           <p class="kicker kicker-cyan"><span class="bar" aria-hidden="true"></span> Architecture</p>
           <h2>Trois couches, un rôle chacune</h2>
-          <p>L'interface Angular appelle l'API Spring Boot, qui est la seule à parler à la base MySQL.</p>
+          <p>L'interface Angular appelle l'API Spring Boot, qui est la seule à parler à la base MySQL.
+            La démo en ligne sur Render tourne, elle, sur H2 en mémoire (profil <code>demo</code>).</p>
         </div>
 
         <div class="layers">
@@ -235,7 +235,7 @@
 <span class="k">Amende</span>, <span class="k">Paiement</span>
 <span class="k">Abonnement</span>, <span class="k">Notification</span></pre>
             <ul class="dots">
-              <li>MySQL 8.4, H2 pour les tests</li>
+              <li>MySQL 8.4, H2 pour les tests et la démo en ligne</li>
               <li>DTO entre l'API et les entités</li>
               <li>Base non exposée à l'extérieur</li>
             </ul>
@@ -411,7 +411,8 @@
           <div class="link-card">
             <span class="label">Démo publique</span>
             <h3>Essayer BIBESTA</h3>
-            <p>Application en ligne sur Netlify, API sur Render. Comptes : <code>demo / demo</code> (étudiant) ou <code>admin / demo</code> (bibliothécaire).</p>
+            <p>Application en ligne sur Netlify, API sur Render avec base H2 en mémoire (profil <code>demo</code>).
+              Comptes : <code>demo / demo</code> (étudiant) ou <code>admin / demo</code> (bibliothécaire).</p>
             <a class="more" href="https://bibesta.netlify.app" target="_blank" rel="noopener">Ouvrir la démo <span aria-hidden="true">→</span></a>
           </div>
           <div class="link-card">

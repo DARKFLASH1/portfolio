@@ -11,7 +11,7 @@
 .top-back:hover { color: var(--primary-soft); }
 
 /* ---------- 1. En-tête du projet ---------- */
-.case-head { position: relative; isolation: isolate; padding: 120px 0 40px; }
+.case-head { position: relative; isolation: isolate; padding: 120px 0 40px; overflow-x: clip; }
 .crumbs { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
 .back {
   display: inline-flex; align-items: center; gap: 8px;
@@ -71,6 +71,16 @@
   box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.8);
 }
 .visual-frame > img { width: 100%; aspect-ratio: 16 / 9; max-height: 640px; object-fit: cover; object-position: top left; transition: transform 0.7s var(--ease); }
+/* Visuel non recadré : la capture garde son ratio d'origine (pas de perte en bas). */
+.visual-frame.frame-full > img { aspect-ratio: auto; max-height: none; }
+/* Visuel « téléphone » : capture verticale centrée sur le fond du cadre. */
+.visual-frame.frame-phone { display: flex; justify-content: center; padding: clamp(20px, 3vw, 36px) 0; }
+.visual-frame.frame-phone::after { display: none; }
+.visual-frame.frame-phone > img {
+  width: auto; height: min(720px, 72vh); aspect-ratio: auto; max-height: none;
+  object-fit: contain; border-radius: 18px;
+  box-shadow: 0 26px 60px -30px rgba(0, 0, 0, 0.9);
+}
 .visual-frame:hover > img { transform: scale(1.01); }
 .visual-frame::after {
   content: ""; position: absolute; inset: auto 0 0 0; height: 30%; pointer-events: none;
@@ -132,6 +142,9 @@
 
 /* ---------- 4. Contexte et objectifs ---------- */
 .split { display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: start; }
+/* Les colonnes doivent pouvoir rétrécir sous la largeur min du contenu
+   (les lignes du bloc terminal sont en nowrap et débordent sinon sur mobile). */
+.split > * { min-width: 0; }
 .split-text h2 { font-size: clamp(1.7rem, 3.4vw, 2.2rem); font-weight: 700; }
 .split-text > p { margin-top: 16px; color: var(--muted); line-height: 1.7; }
 .kicker-violet { color: var(--violet); }
@@ -359,6 +372,8 @@
   .meta-strip { grid-template-columns: 1fr 1fr; padding: 20px; gap: 18px; }
   .meta-strip div:last-child { grid-column: 1 / -1; }
   .visual-frame > img, .visual-frame.media-art { aspect-ratio: 4 / 3; }
+  .visual-frame.frame-phone { padding-top: 56px; }
+  .visual-frame.frame-phone > img { height: min(520px, 62vh); }
   .visual-frame .art-grid { grid-template-columns: repeat(3, 1fr); }
   .hud-right { display: none; }
   .figures { gap: 12px; }
