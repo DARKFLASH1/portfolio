@@ -383,7 +383,7 @@
   .goals, .steps { grid-template-columns: 1fr; }
   .rh-feature-cards, .rh-gallery, .afro-mobile-gallery { grid-template-columns: 1fr; }
   .rh-gallery.file-attente-gallery { grid-template-columns: 1fr; }
-  .rh-gallery.vtech-gallery { grid-template-columns: 1fr; }
+  .rh-gallery.vtech-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .step::after { display: none; }
   .panel, .pipeline, .layer, .feature { padding: 20px; }
   .case-section { padding: 56px 0; }

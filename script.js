@@ -58,3 +58,32 @@ if ('IntersectionObserver' in window && liens.length) {
   }, { rootMargin: '-45% 0px -50% 0px' });
   cibles.forEach((c) => c && suivi.observe(c));
 }
+
+// Visionneuse des captures : agrandit l'image dans la page et se ferme au clic extérieur ou avec Échap.
+const lienCapture = (url) => /\.(?:avif|gif|jpe?g|png|webp)$/i.test(new URL(url, window.location.href).pathname);
+let visionneuseCapture;
+
+document.addEventListener('click', (event) => {
+  const lien = event.target.closest('a[href]');
+  if (!lien || !lienCapture(lien.href) || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+
+  const capture = lien.querySelector('img');
+  const alt = capture?.alt || lien.getAttribute('aria-label') || 'Capture agrandie';
+  if (!visionneuseCapture) {
+    visionneuseCapture = document.createElement('dialog');
+    visionneuseCapture.className = 'capture-lightbox';
+    visionneuseCapture.innerHTML = '<button class="capture-lightbox-close" type="button" aria-label="Fermer la capture agrandie">×</button><img class="capture-lightbox-image">';
+    visionneuseCapture.addEventListener('click', (clickEvent) => {
+      if (clickEvent.target === visionneuseCapture) visionneuseCapture.close();
+    });
+    visionneuseCapture.querySelector('.capture-lightbox-close').addEventListener('click', () => visionneuseCapture.close());
+    document.body.append(visionneuseCapture);
+  }
+
+  const image = visionneuseCapture.querySelector('.capture-lightbox-image');
+  image.src = lien.href;
+  image.alt = alt;
+  visionneuseCapture.setAttribute('aria-label', alt);
+  if (!visionneuseCapture.open) visionneuseCapture.showModal();
+});

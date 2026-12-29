@@ -240,6 +240,27 @@ a.icon-btn:hover { color: var(--primary-soft); background: #2a3344; }
   font-family: var(--mono); font-size: 0.68rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
 }
 
+/* Capture agrandie, ouverte dans la page */
+.capture-lightbox {
+  position: fixed; inset: 0; max-width: min(96vw, 1400px); max-height: 96vh;
+  width: fit-content; height: fit-content; overflow: visible; padding: 0;
+  border: 0; background: transparent; color: var(--text);
+}
+.capture-lightbox::backdrop { background: rgba(4, 7, 12, 0.88); backdrop-filter: blur(5px); }
+.capture-lightbox-image {
+  display: block; max-width: 94vw; max-height: 92vh; width: auto; height: auto;
+  object-fit: contain; border: 1px solid var(--line); border-radius: 14px;
+  background: var(--surface); box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+}
+.capture-lightbox-close {
+  position: fixed; z-index: 1; top: 16px; right: 16px; display: grid; place-items: center;
+  width: 44px; height: 44px; padding: 0; border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 50%; background: rgba(20, 25, 34, 0.92); color: #fff;
+  font: 1.8rem/1 var(--sans); cursor: pointer;
+}
+.capture-lightbox-close:hover { background: var(--primary); }
+.capture-lightbox-close:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+
 /* Visuels abstraits des projets sans capture */
 .media-art { display: flex; flex-direction: column; justify-content: space-between; padding: 20px; }
 .art-esaf  { background: linear-gradient(135deg, rgba(128, 131, 255, 0.22), #1a2130 55%, var(--bg-deep)); }
