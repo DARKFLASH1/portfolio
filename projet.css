@@ -254,6 +254,7 @@
 .rh-metrics span { color: var(--muted); font: 0.65rem/1.45 var(--mono); }
 .rh-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .rh-gallery.file-attente-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.rh-gallery.vtech-gallery img { aspect-ratio: 9 / 16; max-height: 640px; object-fit: contain; background: var(--bg-deep); }
 .rh-gallery-item { overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
 .rh-gallery-item a { display: block; overflow: hidden; background: var(--bg-deep); }
 .rh-gallery-item img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top left; transition: transform 0.5s var(--ease); }
@@ -382,6 +383,7 @@
   .goals, .steps { grid-template-columns: 1fr; }
   .rh-feature-cards, .rh-gallery, .afro-mobile-gallery { grid-template-columns: 1fr; }
   .rh-gallery.file-attente-gallery { grid-template-columns: 1fr; }
+  .rh-gallery.vtech-gallery { grid-template-columns: 1fr; }
   .step::after { display: none; }
   .panel, .pipeline, .layer, .feature { padding: 20px; }
   .case-section { padding: 56px 0; }
