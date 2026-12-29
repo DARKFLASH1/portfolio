@@ -51,7 +51,7 @@
             Retour aux projets
           </a>
           <div class="badges">
-            <span class="badge badge-live"><span class="ping" aria-hidden="true"></span> Travail en équipe</span>
+            <span class="badge badge-live"><span class="ping" aria-hidden="true"></span> Déployé en ligne</span>
             <span class="badge">Projet tutoré</span>
           </div>
         </div>
@@ -72,23 +72,50 @@
           <div><dt class="label">Stack</dt><dd><strong>PHP 8 · MySQL</strong><br><small class="c-violet">JavaScript</small></dd></div>
         </dl>
 
-        <!-- 2. VISUEL PRINCIPAL
-             TODO : remplace ce bloc par une capture de l'écran de la salle d'attente
-             (voir l'en-tête de projets/bibesta.html pour l'exemple) -->
+        <!-- 2. CAPTURE PRINCIPALE -->
         <figure class="case-visual">
-          <div class="visual-frame media-art art-ticket" role="img" aria-label="Illustration : écran de salle d'attente, ticket A-042 appelé au guichet 3">
-            <span class="media-label">Écran de la salle d'attente</span>
-            <div class="art-ticket-main" aria-hidden="true">
-              <span class="ticket-no">A-042</span>
-              <span class="ticket-to">→ Guichet 3</span>
-            </div>
-            <span class="media-meta"><span class="dot" aria-hidden="true"></span> Mise à jour toutes les 3 secondes</span>
-          </div>
+          <a class="visual-frame" href="../images/file-attente-ecran.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture de l'écran de salle d'attente">
+            <span class="hud hud-left"><span class="dot" aria-hidden="true"></span> Capture réelle</span>
+            <span class="hud hud-right">Écran public · Actualisation 3 s</span>
+            <img src="../images/file-attente-ecran.webp" width="1280" height="800"
+                 alt="Écran public avec les tickets appelés, les guichets et les prochains clients pour chaque service">
+          </a>
           <figcaption class="visual-caption">
-            <span>Illustration de l'écran public : le ticket appelé et son guichet.</span>
-            <span>Grand écran de la salle</span>
+            <span>Écran public : tickets appelés, guichets et prochains clients pour chaque service.</span>
+            <span>Cliquer pour agrandir</span>
           </figcaption>
         </figure>
+      </div>
+    </section>
+
+    <!-- CAPTURES DES INTERFACES -->
+    <section class="case-section">
+      <div class="wrap">
+        <div class="block-head">
+          <p class="kicker"><span class="bar" aria-hidden="true"></span> Captures d’écran</p>
+          <h2>Trois espaces, une même file d’attente</h2>
+          <p>Les interfaces client, agent et administrateur sont montrées avec des données fictives.</p>
+        </div>
+        <div class="rh-gallery file-attente-gallery">
+          <figure class="rh-gallery-item">
+            <a href="../images/file-attente-client.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture de l'interface client">
+              <img src="../images/file-attente-client.webp" width="1280" height="900" loading="lazy" alt="Interface client : ticket obtenu, position dans la file et services disponibles">
+            </a>
+            <figcaption>Borne client · choix du service et suivi du ticket</figcaption>
+          </figure>
+          <figure class="rh-gallery-item">
+            <a href="../images/file-attente-agent.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture du poste agent">
+              <img src="../images/file-attente-agent.webp" width="1280" height="900" loading="lazy" alt="Poste agent : action pour appeler le prochain client et liste des tickets du service">
+            </a>
+            <figcaption>Poste agent · appel du prochain client et suivi du service</figcaption>
+          </figure>
+          <figure class="rh-gallery-item">
+            <a href="../images/file-attente-statistiques.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture des statistiques">
+              <img src="../images/file-attente-statistiques.webp" width="1280" height="1397" loading="lazy" alt="Tableau de bord administrateur : volumes, temps d'attente et activité par agent">
+            </a>
+            <figcaption>Administration · statistiques par service et par agent</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -303,16 +330,15 @@
         </div>
         <div class="links">
           <div class="link-card">
-            <span class="label">Code source</span>
-            <h3>Dépôt privé</h3>
-            <!-- TODO : avant de rendre ce dépôt public, retire les identifiants de test du README -->
-            <p>Le dépôt est privé : c'est un travail d'équipe réalisé dans le cadre de ma formation.</p>
-            <span class="more more-muted">Dépôt privé</span>
+            <span class="label">Démo en ligne</span>
+            <h3>Tester l’application</h3>
+            <p>Parcours client, poste agent et écran public de salle d’attente.</p>
+            <a class="more" href="https://gestionticket.gamer.gd/" target="_blank" rel="noopener">Ouvrir la démo <span aria-hidden="true">↗</span></a>
           </div>
           <div class="link-card">
             <span class="label">Gestion de projet</span>
             <h3>Mon rôle de chef de projet</h3>
-            <p>Répartition des tâches, suivi de l'équipe et intégration du travail de chacun.</p>
+            <p>Répartition des tâches, suivi de l'équipe et intégration du travail de chacun. Le dépôt reste privé car c'est un projet d'équipe réalisé dans le cadre de ma formation.</p>
             <span class="more more-muted">À raconter en entretien</span>
           </div>
           <div class="link-card">
