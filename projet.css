@@ -260,6 +260,14 @@
 .rh-gallery-item img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top left; transition: transform 0.5s var(--ease); }
 .rh-gallery-item a:hover img { transform: scale(1.025); }
 .rh-gallery-item figcaption { padding: 14px 18px; color: var(--muted); font: 0.72rem/1.5 var(--mono); }
+.vtech-comparisons { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.vtech-compare { overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.vtech-compare > figcaption { padding: 14px 18px; color: var(--text); font: 0.8rem/1.4 var(--mono); }
+.vtech-theme-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--bg-deep); }
+.vtech-theme-pair a { position: relative; display: flex; justify-content: center; overflow: hidden; border-top: 1px solid var(--line); }
+.vtech-theme-pair a + a { border-left: 1px solid var(--line); }
+.vtech-theme-pair img { display: block; width: 100%; height: auto; aspect-ratio: 562 / 1280; object-fit: contain; }
+.vtech-theme-pair span { position: absolute; z-index: 1; top: 8px; left: 8px; padding: 4px 8px; border-radius: 6px; background: rgba(8, 12, 19, 0.82); color: #fff; font: 0.6rem/1.3 var(--mono); }
 
 /* ---------- 6. Fonctionnalités clés ---------- */
 .features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
@@ -383,7 +391,7 @@
   .goals, .steps { grid-template-columns: 1fr; }
   .rh-feature-cards, .rh-gallery, .afro-mobile-gallery { grid-template-columns: 1fr; }
   .rh-gallery.file-attente-gallery { grid-template-columns: 1fr; }
-  .rh-gallery.vtech-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vtech-comparisons { grid-template-columns: 1fr; }
   .step::after { display: none; }
   .panel, .pipeline, .layer, .feature { padding: 20px; }
   .case-section { padding: 56px 0; }
